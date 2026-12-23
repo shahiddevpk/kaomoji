@@ -3,6 +3,7 @@
   "framework": "astro",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "trailingSlash": true,
   "installCommand": "npm install",
   "headers": [
     {
@@ -337,6 +338,16 @@
     {
       "source": "/text-face/",
       "destination": "/text-faces/",
+      "permanent": true
+    },
+    {
+      "source": "/cute-symbols/page/1",
+      "destination": "/cute-symbols/",
+      "permanent": true
+    },
+    {
+      "source": "/cute-symbols/page/1/",
+      "destination": "/cute-symbols/",
       "permanent": true
     },
     {

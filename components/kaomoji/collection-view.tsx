@@ -78,16 +78,102 @@ function TableSection({
   );
 }
 
+/**
+ * /cute-symbols/ splits its sections across pages to keep page 1 light on mobile.
+ * Page 1 shows the first CUTE_SYMBOLS_PAGE1_SECTIONS groups; page 2 shows the rest.
+ */
+const CUTE_SYMBOLS_PAGE1_SECTIONS = 5;
+
+export function cuteSymbolsPageCount(): number {
+  return collections["cute-symbols"].length > CUTE_SYMBOLS_PAGE1_SECTIONS ? 2 : 1;
+}
+
+function CollectionPagination({
+  basePath,
+  current,
+  total,
+}: {
+  basePath: string;
+  current: number;
+  total: number;
+}) {
+  const focus =
+    "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring";
+  const touch =
+    "inline-flex min-h-11 min-w-11 items-center justify-center rounded-full type-button";
+  const dominantClass = `${touch} border border-primary bg-primary px-5 font-semibold text-accent-foreground transition-colors hover:border-primary-hover hover:bg-primary-hover ${focus}`;
+  const disabledClass = `${touch} cursor-not-allowed border border-border bg-secondary px-5 font-medium text-foreground`;
+  const pageQuietClass = `${touch} border border-border bg-card px-3 text-muted transition-colors hover:border-primary hover:bg-hover hover:text-foreground ${focus}`;
+  const pageCurrentClass = `${touch} border border-primary bg-primary px-3 font-semibold text-accent-foreground`;
+  const href = (n: number) => (n <= 1 ? `${basePath}/` : `${basePath}/page/${n}/`);
+  const pages = Array.from({ length: total }, (_, i) => i + 1);
+  return (
+    <nav
+      aria-label="Pagination"
+      className="mt-6 flex flex-wrap items-center justify-center gap-2"
+    >
+      {current > 1 ? (
+        <Link href={href(current - 1)} className={dominantClass}>
+          Previous
+        </Link>
+      ) : (
+        <span className={disabledClass} aria-disabled="true">
+          Previous
+        </span>
+      )}
+      <ul className="m-0 flex list-none flex-wrap items-center justify-center gap-2 p-0">
+        {pages.map((n) => (
+          <li key={n}>
+            {n === current ? (
+              <span className={pageCurrentClass} aria-current="page">
+                {n}
+              </span>
+            ) : (
+              <Link href={href(n)} className={pageQuietClass} aria-label={`Page ${n}`}>
+                {n}
+              </Link>
+            )}
+          </li>
+        ))}
+      </ul>
+      {current < total ? (
+        <Link href={href(current + 1)} className={dominantClass}>
+          Next
+        </Link>
+      ) : (
+        <span className={disabledClass} aria-disabled="true">
+          Next
+        </span>
+      )}
+    </nav>
+  );
+}
+
 /** Copy-paste page for a curated non-kaomoji collection (emoticons, symbols, combos). */
 export function CollectionView({
   page,
   collectionKey,
+  pageNumber = 1,
 }: {
   page: SitePage;
   collectionKey: CollectionKey;
+  pageNumber?: number;
 }) {
-  const sections = collections[collectionKey];
+  const allSections = collections[collectionKey];
+  const paged = collectionKey === "cute-symbols" && cuteSymbolsPageCount() > 1;
+  const totalPages = paged ? cuteSymbolsPageCount() : 1;
+  const safePage = Math.min(Math.max(1, Math.floor(pageNumber)), totalPages);
+  const sections = !paged
+    ? allSections
+    : safePage === 1
+      ? allSections.slice(0, CUTE_SYMBOLS_PAGE1_SECTIONS)
+      : allSections.slice(CUTE_SYMBOLS_PAGE1_SECTIONS);
+  const showEducation = safePage === 1;
   const total = countCollection(collectionKey);
+  const shownItems = sections.reduce((n, s) => n + s.items.length, 0);
+  const shownBefore = allSections
+    .slice(0, allSections.indexOf(sections[0]!))
+    .reduce((n, s) => n + s.items.length, 0);
   const related = relatedPages(page);
   const listItems = sections
     .flatMap((s, si) =>
@@ -103,13 +189,23 @@ export function CollectionView({
 
   return (
     <article className="mx-auto w-full max-w-6xl px-4 py-8">
-      <JsonLd data={breadcrumbJsonLd(page)} />
-      <JsonLd data={itemListJsonLd(page, listItems)} />
-      {faqSchema ? <JsonLd data={faqSchema} /> : null}
-      {howToSchema ? <JsonLd data={howToSchema} /> : null}
+      <JsonLd data={breadcrumbJsonLd(page, { pageNumber: safePage })} />
+      {showEducation ? <JsonLd data={itemListJsonLd(page, listItems)} /> : null}
+      {showEducation && faqSchema ? <JsonLd data={faqSchema} /> : null}
+      {showEducation && howToSchema ? <JsonLd data={howToSchema} /> : null}
       <Breadcrumbs page={page} />
-      <h1 className="mt-4 type-h1 lcp-hero tracking-tight">{page.heading}</h1>
-      <p className="mt-3 max-w-2xl type-body text-muted lcp-hero">{page.intro}</p>
+      <h1 className="mt-4 type-h1 lcp-hero tracking-tight">
+        {page.heading}
+        {safePage > 1 ? <span className="text-muted"> - page {safePage}</span> : null}
+      </h1>
+      {showEducation ? (
+        <p className="mt-3 max-w-2xl type-body text-muted lcp-hero">{page.intro}</p>
+      ) : (
+        <p className="mt-3 max-w-2xl type-body text-muted lcp-hero">
+          More cute symbols to copy and paste: brackets, dividers, arrows, tiny faces, and
+          other handy marks. Tap any symbol to copy it.
+        </p>
+      )}
 
       <nav aria-label="Jump to section" className="mt-5">
         <ul className="chip-row">
@@ -126,7 +222,9 @@ export function CollectionView({
       <LazyRecentlyCopied />
 
       <p className="mt-6 type-meta">
-        {total} items in {sections.length} groups. Tap Copy on any one.
+        {paged
+          ? `Showing ${shownBefore + 1}-${shownBefore + shownItems} of ${total} items (page ${safePage} of ${totalPages}). Tap Copy on any one.`
+          : `${total} items in ${sections.length} groups. Tap Copy on any one.`}
       </p>
 
       {sections.map((s) => (
@@ -159,7 +257,11 @@ export function CollectionView({
         </section>
       ))}
 
-      {page.howTo && page.howTo.length > 0 ? (
+      {paged ? (
+        <CollectionPagination basePath={page.path} current={safePage} total={totalPages} />
+      ) : null}
+
+      {showEducation && page.howTo && page.howTo.length > 0 ? (
         <section className="mt-10 max-w-2xl" aria-labelledby="how-these-work">
           <h2 id="how-these-work" className="type-h2">
             How to use them
@@ -174,13 +276,15 @@ export function CollectionView({
         </section>
       ) : null}
 
-      <LearnSection
-        heading={`About ${page.label.toLowerCase()}`}
-        definition={page.definition}
-        learnMore={page.learnMore}
-      />
+      {showEducation ? (
+        <LearnSection
+          heading={`About ${page.label.toLowerCase()}`}
+          definition={page.definition}
+          learnMore={page.learnMore}
+        />
+      ) : null}
 
-      <FaqSection faqs={page.faqs} />
+      {showEducation ? <FaqSection faqs={page.faqs} /> : null}
 
       {related.length > 0 ? (
         <section className="mt-10" aria-labelledby="related-heading">

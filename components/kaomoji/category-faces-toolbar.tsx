@@ -7,6 +7,23 @@ export type ToolbarFace = {
   name: string;
 };
 
+/** Natural plural noun for the search hint, so labels like "Text faces" never read "face face". */
+function searchNoun(label?: string): string {
+  if (!label) return "faces";
+  const special: Record<string, string> = {
+    "Text faces": "text faces",
+    "Lenny face": "Lenny faces",
+    Japanese: "Japanese emoticons",
+    Animals: "animal faces",
+    "Thank you": "thank-you faces",
+    Borders: "borders",
+    Art: "kaomoji art",
+  };
+  if (special[label]) return special[label];
+  const keepCase = /^(Halloween|Christmas|Thanksgiving|Valentine's Day|New Year|Roblox|UwU)$/.test(label);
+  return `${keepCase ? label : label.toLowerCase()} faces`;
+}
+
 export function CategoryFacesToolbar({
   items,
   total,
@@ -14,6 +31,7 @@ export function CategoryFacesToolbar({
   rangeStart,
   rangeEnd,
   pagination = null,
+  label,
 }: {
   items: ToolbarFace[];
   total: number;
@@ -21,6 +39,8 @@ export function CategoryFacesToolbar({
   rangeStart: number;
   rangeEnd: number;
   pagination?: ReactNode;
+  /** Page label, used to vary the search hint per collection. */
+  label?: string;
 }) {
   const showingLabel =
     safePage > 1 && items.length > 0
@@ -29,7 +49,9 @@ export function CategoryFacesToolbar({
 
   const hint =
     total > items.length || safePage > 1
-      ? ". Use search in the header for the full set"
+      ? label === "Copy and paste"
+        ? ". Search in the header to browse the full library"
+        : `. Search in the header to find more ${searchNoun(label)}`
       : " in this set";
 
   return (

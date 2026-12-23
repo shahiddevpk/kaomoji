@@ -40,7 +40,10 @@ export function pageMetadata(
 
   return {
     title: page.path === "/" ? { absolute: segment } : segment,
-    description: page.description,
+    description:
+      pageNumber > 1
+        ? `${page.description} (page ${pageNumber})`
+        : page.description,
     ...(robots ? { robots } : {}),
     alternates: {
       canonical,

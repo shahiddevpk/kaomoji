@@ -21,11 +21,6 @@ export default function ContactPage() {
         >
           hello@pastekaomoji.com
         </a>
-        {" "}
-        or call{" "}
-        <a href="tel:+923485903367" className={emailLink}>
-          +92 348 5903367
-        </a>
         . There is no contact form, account system, or chat on
         pastekaomoji.com.
       </p>

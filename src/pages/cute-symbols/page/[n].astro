@@ -1,0 +1,15 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { CollectionView, cuteSymbolsPageCount } from "@/components/kaomoji/collection-view";
+import { pageMetadata } from "@/lib/seo";
+import { getPage } from "@/lib/site";
+
+export function getStaticPaths() {
+  const paths: { params: { n: string } }[] = [];
+  for (let n = 2; n <= cuteSymbolsPageCount(); n++) paths.push({ params: { n: String(n) } });
+  return paths;
+}
+const page = getPage("/cute-symbols");
+const num = Number(Astro.params.n);
+---
+<Base meta={pageMetadata(page, { pageNumber: num })}><CollectionView page={page} collectionKey="cute-symbols" pageNumber={num} /></Base>

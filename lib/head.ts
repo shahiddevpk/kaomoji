@@ -11,7 +11,9 @@ function abs(u: string): string {
 function robotsContent(r: Metadata["robots"]): string | undefined {
   if (!r) return undefined;
   const parts = [r.index === false ? "noindex" : "index", r.follow === false ? "nofollow" : "follow"];
-  for (const [k, v] of Object.entries(r)) {
+  // Indexable pages carry the googleBot preview directives in the robots meta too.
+  const gb = r.index === false ? undefined : (r as { googleBot?: Record<string, unknown> }).googleBot;
+  for (const [k, v] of Object.entries(gb ? { ...r, ...gb } : r)) {
     if (k === "index" || k === "follow" || k === "googleBot" || v == null) continue;
     parts.push(typeof v === "boolean" ? (v ? k : "") : `${k}:${v}`);
   }

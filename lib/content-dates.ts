@@ -57,6 +57,7 @@ function contentModified(page: SitePage): string {
     case "/cute-symbols":
     case "/privacy":
     case "/kaomoji-generator":
+    case "/contact":
       // Keyword & copy optimization pass (2026-12-23).
       return "2026-12-23";
     case "/":
@@ -85,6 +86,8 @@ function contentModified(page: SitePage): string {
     case "/shy-kaomoji":
       return "2026-10-19";
     case "/christmas-kaomoji":
+      // Expanded with greeting templates, chat examples, and platform notes (2026-12-23).
+      return "2026-12-23";
     case "/thanksgiving-kaomoji":
     case "/sorry-kaomoji":
     case "/thank-you-kaomoji":
@@ -95,7 +98,10 @@ function contentModified(page: SitePage): string {
       return "2026-10-19";
     case "/new-year-kaomoji":
     case "/winter-kaomoji":
+      return "2026-10-21";
     case "/valentine-kaomoji":
+      // Expanded with tone table, chat examples, and platform notes (2026-12-23).
+      return "2026-12-23";
     case "/disclaimer":
       return "2026-10-21";
     case "/emoji-copy-paste":
@@ -113,6 +119,9 @@ function contentModified(page: SitePage): string {
     case "/art-kaomoji":
     case "/kaomoji-app":
       return "2026-10-24";
+    case "/terms":
+      // Terms wording revised; visible effective date is October 21, 2026.
+      return "2026-10-21";
     default:
       return "2026-09-25";
   }

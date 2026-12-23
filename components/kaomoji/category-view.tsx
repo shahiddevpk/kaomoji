@@ -210,10 +210,74 @@ function meaningsCopy(page: SitePage): { heading: string; lead: string } {
       const label = meaningLabel(page.label);
       return {
         heading: `Popular ${label} kaomoji and what they mean`,
-        lead: `Every face is built from characters that each play a part. Here is how the most-used ${label} faces work.`,
+        lead: meaningsLead(page.path, label),
       };
     }
   }
+}
+
+/** Lead line for the meanings cards, varied by mood so category pages do not share one sentence. */
+const MEANINGS_LEADS: Record<string, string> = {
+  "/happy-kaomoji": "Happy faces lean on wide eyes, open mouths, and raised arms.",
+  "/sad-kaomoji": "Sad faces use lowered eyes, small mouths, and quiet posture.",
+  "/crying-kaomoji": "Crying faces add tears, usually drawn with ; or T shapes.",
+  "/angry-kaomoji": "Angry faces use sharp brows, clenched mouths, and anger marks.",
+  "/shy-kaomoji": "Shy faces hide behind blush marks, small mouths, and turned eyes.",
+  "/love-kaomoji": "Love faces pair soft eyes with hearts, blushes, and open arms.",
+  "/kiss-kaomoji": "Kiss faces use puckered mouths like 3, z, or chu, often with a heart.",
+  "/hug-kaomoji": "Hug faces reach out with arms like っ and づ around the cheeks.",
+  "/smug-kaomoji": "Smug faces use sideways glances, tilted mouths, and a raised brow.",
+  "/sleepy-kaomoji": "Sleepy faces use closed or flat eyes, often followed by zzZ.",
+  "/confused-kaomoji": "Confused faces tilt their eyes or add a question mark beside the head.",
+  "/shocked-kaomoji": "Shocked faces open the eyes and mouth wide, sometimes with sweat drops.",
+  "/scared-kaomoji": "Scared faces use trembling lines, wide eyes, and sweat drops.",
+  "/sick-kaomoji": "Sick faces use pale eyes, wavy mouths, and marks like thermometers.",
+  "/nervous-kaomoji": "Nervous faces mix sweat drops, wavy mouths, and uneasy eyes.",
+  "/sweat-kaomoji": "Sweat drop faces add a bead of sweat to show relief or awkwardness.",
+  "/pout-kaomoji": "Pouting faces puff the cheeks or push the lips forward with a small frown.",
+  "/fight-kaomoji": "Fight faces throw punches with arms like ノ and 彡 motion lines.",
+  "/cool-kaomoji": "Cool faces wear shades like ヽ(⌐■_■)ノ or lean back with a calm grin.",
+  "/devil-kaomoji": "Devil and goth faces add horns, dark eyes, and a sly grin.",
+  "/sorry-kaomoji": "Sorry faces bow the head or press hands together in apology.",
+  "/thank-you-kaomoji": "Thank-you faces bow or hold out hands, often with a small heart.",
+  "/excited-kaomoji": "Excited faces raise both arms and open the mouth wide.",
+  "/giggling-kaomoji": "Giggling faces cover the mouth with a hand or add small laugh marks.",
+  "/smile-kaomoji": "Smiling faces use curved eyes and gentle mouths like ‿ and ▽.",
+  "/wink-kaomoji": "Winking faces close one eye, often with a small smile.",
+  "/thinking-kaomoji": "Thinking faces look up or sideways, sometimes with a hand on the chin.",
+  "/waving-kaomoji": "Waving faces lift one arm, drawn with ノ or ﾉ, beside a smile.",
+  "/running-kaomoji": "Running faces lean forward with motion lines behind them.",
+  "/dance-kaomoji": "Dancing faces swing their arms and add music notes like ♪.",
+  "/bowing-kaomoji": "Bowing faces lower the head, often with arms stretched forward.",
+  "/thumbs-up-kaomoji": "Thumbs-up faces raise a hand like b or d beside a confident smile.",
+  "/sparkle-kaomoji": "Sparkle faces surround a smile with stars and glitter marks.",
+  "/star-kaomoji": "Star faces use ☆ or ★ as eyes, cheeks, or decorations.",
+  "/flower-kaomoji": "Flower faces hold blossoms like ✿ or wear petals beside the cheeks.",
+  "/food-kaomoji": "Food faces hold snacks, drinks, or treats next to a happy mouth.",
+  "/birthday-kaomoji": "Birthday faces carry cakes, candles, and party marks.",
+  "/halloween-kaomoji": "Halloween faces dress up as ghosts, pumpkins, and witches.",
+  "/thanksgiving-kaomoji": "Thanksgiving faces bring turkeys, pies, and fall leaves.",
+  "/new-year-kaomoji": "New Year faces add fireworks, bells, and countdown greetings.",
+  "/winter-kaomoji": "Winter faces bundle up with snowflakes, scarves, and snowmen.",
+  "/aesthetic-kaomoji": "Aesthetic faces wrap soft smiles in ribbons, sparkles, and frames.",
+  "/animal-kaomoji": "Animal faces borrow ears, snouts, and paws from many creatures.",
+  "/dog-kaomoji": "Dog faces use floppy ears, round noses, and wagging tails.",
+  "/bunny-kaomoji": "Bunny faces use long ears like ʕ or ∪ and small round mouths.",
+  "/bear-kaomoji": "Bear faces use round ears like ʕ and a small snout like ᴥ.",
+  "/fish-kaomoji": "Fish faces use shapes like ><> and bubbles around them.",
+  "/japanese-emoticons": "Japanese emoticons read upright and pack a lot of feeling into a few characters.",
+  "/text-faces": "Text faces mix Western emoticons and Japanese kaomoji in one set.",
+  "/uwu-kaomoji": "UwU faces use closed happy eyes and the UwU mouth itself.",
+  "/roblox-kaomoji": "Roblox faces stick to short, simple characters that fit game chat.",
+  "/lenny-face": "Lenny faces share the same ( ͡° ͜ʖ ͡°) core with small twists.",
+  "/shrug-kaomoji": "Shrug faces raise both arms beside a flat, unbothered face.",
+};
+
+function meaningsLead(path: string, label: string): string {
+  const first =
+    MEANINGS_LEADS[path] ??
+    `Each ${label} face gets its mood from a few small characters.`;
+  return `${first} Here is how the most popular ones are built.`;
 }
 
 /** Lowercase mood labels mid-sentence, but keep holiday and proper names capitalized. */
@@ -411,6 +475,7 @@ export function CategoryView({
         </h2>
         <CategoryFacesToolbar
           items={toolbarItems}
+          label={page.label}
           total={total}
           safePage={safePage}
           rangeStart={rangeStart}

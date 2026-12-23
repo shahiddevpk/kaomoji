@@ -56,7 +56,7 @@ export const guides: Guide[] = [
       "Every phone and computer can type kaomoji without an app, but the tools are just hidden. This guide walks through the built-in kaomoji lists on each device, how to turn your favorite face into a two-letter shortcut, and how to fix faces that break when you paste them.",
     face: "(＾▽＾)⌨",
     published: "2026-10-20",
-    updated: "2026-10-20",
+    updated: "2026-12-23",
     related: ["/kaomoji-copy-paste", "/shrug-kaomoji", "/lenny-face", "/japanese-emoticons"],
     sections: [
       {
@@ -65,7 +65,7 @@ export const guides: Guide[] = [
         blocks: [
           {
             type: "p",
-            text: "Kaomoji are ordinary Unicode text, so the quickest method on any device is to copy a face and paste it. Open a page such as [kaomoji copy and paste](/kaomoji-copy-paste/), tap Copy, then long-press (phone) or press Ctrl + V / Command + V (computer) wherever you are typing. No app, keyboard, or font is required.",
+            text: "Kaomoji are ordinary Unicode text, so the quickest method on any device is to copy a face and paste it. Open a page such as [kaomoji copy and paste](/kaomoji-copy-paste/), tap Copy, then long-press (phone) or press Ctrl + V / Command + V (computer) wherever you are typing. No app, keyboard, or font is required. If you copy faces often, you can add the [kaomoji app](/kaomoji-app/) to your home screen and keep it one tap away.",
           },
           {
             type: "p",
