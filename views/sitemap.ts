@@ -1,111 +1,9 @@
 import type { MetadataRoute } from "next";
-import { postPath, posts, postsForPage } from "@/lib/blog";
-import { guidePath, guides, guidesForPage } from "@/lib/guides";
+import { postPath, posts } from "@/lib/blog";
+import { guidePath, guides } from "@/lib/guides";
 import { pages, type SitePage } from "@/lib/site";
+import { pageLastModified } from "@/lib/content-dates";
 import { absoluteUrl } from "@/lib/utils";
-
-/** Existing pages that gained links to the phase 2 emoji pages (2026-11-15). */
-const REFRESHED_2026_11_15 = new Set([
-  "/emoji-copy-paste",
-  "/cat-kaomoji",
-  "/cute-kaomoji",
-  "/smile-kaomoji",
-  "/happy-kaomoji",
-  "/giggling-kaomoji",
-  "/cute-symbols",
-  "/lenny-face",
-  "/animal-kaomoji",
-  "/uwu-kaomoji",
-  "/sleepy-kaomoji",
-  "/kaomoji-copy-paste",
-]);
-
-/** Latest content date: page's own edit date, or a newer guide or post it now features. */
-function lastModified(page: SitePage): string {
-  const dates = [
-    contentModified(page),
-    ...(REFRESHED_2026_11_15.has(page.path) ? ["2026-11-15"] : []),
-    ...guidesForPage(page.path).map((g) => g.updated),
-    ...postsForPage(page.path).map((p) => p.updated),
-  ];
-  return dates.reduce((latest, d) => (d > latest ? d : latest));
-}
-
-function contentModified(page: SitePage): string {
-  switch (page.path) {
-    case "/":
-      // Guides section + guide links added to the hub.
-      return "2026-10-20";
-    case "/halloween-kaomoji":
-      // Happy Halloween & trick-or-treat group, 20 new faces, new FAQs.
-      return "2026-10-25";
-    case "/kaomoji-copy-paste":
-    case "/japanese-emoticons":
-    case "/text-faces":
-    case "/thumbs-up-kaomoji":
-    case "/bowing-kaomoji":
-    case "/running-kaomoji":
-    case "/star-kaomoji":
-    case "/bear-kaomoji":
-    case "/waving-kaomoji":
-    case "/flower-kaomoji":
-    case "/thinking-kaomoji":
-    case "/cute-kaomoji":
-    case "/happy-kaomoji":
-    case "/cat-kaomoji":
-    case "/sad-kaomoji":
-    case "/crying-kaomoji":
-    case "/table-flip-kaomoji":
-    case "/fight-kaomoji":
-    case "/pout-kaomoji":
-      return "2026-10-05";
-    case "/lenny-face":
-    case "/shrug-kaomoji":
-    case "/uwu-kaomoji":
-    case "/food-kaomoji":
-    case "/emoticons":
-    case "/cute-symbols":
-    case "/emoji-combos":
-    case "/shy-kaomoji":
-      return "2026-10-19";
-    case "/halloween-kaomoji":
-    case "/christmas-kaomoji":
-    case "/thanksgiving-kaomoji":
-    case "/bear-kaomoji":
-    case "/table-flip-kaomoji":
-    case "/hug-kaomoji":
-    case "/sorry-kaomoji":
-    case "/thank-you-kaomoji":
-    case "/cool-kaomoji":
-    case "/sick-kaomoji":
-    case "/scared-kaomoji":
-    case "/devil-kaomoji":
-      return "2026-10-19";
-    case "/new-year-kaomoji":
-    case "/winter-kaomoji":
-    case "/valentine-kaomoji":
-    case "/disclaimer":
-      return "2026-10-21";
-    case "/emoji-copy-paste":
-    case "/heart-emoji":
-    case "/crying-emoji":
-    case "/star-emoji":
-      return "2026-11-04";
-    case "/smiley-face-emoji":
-    case "/cat-emoji":
-    case "/funny-emoji":
-    case "/cute-emoji":
-    case "/symbols-copy-paste":
-      return "2026-11-15";
-    case "/border-kaomoji":
-    case "/roblox-kaomoji":
-    case "/art-kaomoji":
-    case "/kaomoji-app":
-      return "2026-10-24";
-    default:
-      return "2026-09-25";
-  }
-}
 
 /** Modest sitemap priorities - one intent owner per URL. */
 function sitemapPriority(page: SitePage): number {
@@ -232,7 +130,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   const pageEntries: MetadataRoute.Sitemap = pages.map((page) => ({
     url: absoluteUrl(page.path),
-    lastModified: lastModified(page),
+    lastModified: pageLastModified(page),
     changeFrequency:
       page.group === "hub"
         ? "weekly"

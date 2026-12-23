@@ -53,7 +53,7 @@ export const guides: Guide[] = [
     description:
       "Step-by-step ways to type kaomoji on every device: the hidden iPhone ^_^ keyboard, Gboard emoticons, the Windows kaomoji panel, and Mac text replacements.",
     intro:
-      "Every phone and computer can type kaomoji without an app — the tools are just hidden. This guide walks through the built-in kaomoji lists on each device, how to turn your favorite face into a two-letter shortcut, and how to fix faces that break when you paste them.",
+      "Every phone and computer can type kaomoji without an app, but the tools are just hidden. This guide walks through the built-in kaomoji lists on each device, how to turn your favorite face into a two-letter shortcut, and how to fix faces that break when you paste them.",
     face: "(＾▽＾)⌨",
     published: "2026-10-20",
     updated: "2026-10-20",
@@ -160,7 +160,7 @@ export const guides: Guide[] = [
           },
           {
             type: "p",
-            text: "If you add the Japanese – Romaji input source, typing 'kao' and pressing Space usually offers a few faces among the conversion candidates — a quick option for simple smiles.",
+            text: "If you add the Japanese – Romaji input source, typing 'kao' and pressing Space usually offers a few faces among the conversion candidates, a quick option for simple smiles.",
           },
         ],
       },
@@ -252,7 +252,7 @@ export const guides: Guide[] = [
     description:
       "Kaomoji (顔文字) are Japanese text faces like (◕‿◕). Learn what the word means, where kaomoji came from, and how they differ from emoticons and emoji.",
     intro:
-      "Kaomoji are faces built from text characters — (◕‿◕), (╥﹏╥), ¯\\_(ツ)_/¯ — that you read upright instead of tilting your head. Here is what the word means, how they grew out of 1980s Japanese computer networks, and why people still use them in a world full of emoji.",
+      "Kaomoji are faces built from text characters, such as (◕‿◕), (╥﹏╥), and ¯\\_(ツ)_/¯, that you read upright instead of tilting your head. Here is what the word means, how they grew out of 1980s Japanese computer networks, and why people still use them in a world full of emoji.",
     face: "(・ω・)?",
     published: "2026-10-20",
     updated: "2026-10-20",
@@ -278,7 +278,7 @@ export const guides: Guide[] = [
         blocks: [
           {
             type: "p",
-            text: "Western [emoticons](/emoticons/) like :-) and ;) are sideways: you tilt your head left to see the face. Kaomoji are horizontal and read straight on, with eyes, mouth, and face outline in their natural places. That small change has a big effect — because the face is upright, the eyes can carry the emotion.",
+            text: "Western [emoticons](/emoticons/) like :-) and ;) are sideways: you tilt your head left to see the face. Kaomoji are horizontal and read straight on, with eyes, mouth, and face outline in their natural places. That small change has a big effect: because the face is upright, the eyes can carry the emotion.",
           },
           {
             type: "table",
@@ -304,12 +304,12 @@ export const guides: Guide[] = [
           {
             type: "list",
             items: [
-              "1982: Computer scientist Scott Fahlman proposes :-) and :-( on a Carnegie Mellon message board to mark jokes — the sideways emoticon is born.",
+              "1982: Computer scientist Scott Fahlman proposes :-) and :-( on a Carnegie Mellon message board to mark jokes. The sideways emoticon is born.",
               "1986: The upright (^_^) face appears on ASCII NET, an early Japanese online network. It is widely credited as one of the first kaomoji.",
               "Late 1980s–1990s: Japanese PC networks and mobile phones support thousands of full-width characters, including katakana and symbols, so faces become far more detailed than ASCII allows.",
               "1999: Shigetaka Kurita designs the first widely used emoji set for NTT Docomo phones. Emoji are pictures; kaomoji stay text.",
               "2000s: Forums like 2channel spread complex faces such as (╯°□°)╯︵ ┻━┻ and ヽ(´ー｀)ノ, and anime fandoms carry them worldwide.",
-              "2010s–today: Unicode support on every phone lets kaomoji travel anywhere text does — Discord, TikTok bios, game chats, and code comments.",
+              "2010s–today: Unicode support on every phone lets kaomoji travel anywhere text does: Discord, TikTok bios, game chats, and code comments.",
             ],
           },
         ],
@@ -325,13 +325,13 @@ export const guides: Guide[] = [
               ["Example", ":-)", "(◕‿◕)", "😊"],
               ["Made of", "Basic keyboard symbols", "Unicode text characters", "Pictures in a Unicode font"],
               ["Reading direction", "Sideways", "Upright", "Upright"],
-              ["Looks the same everywhere", "Yes", "Mostly (font-dependent)", "No — each platform draws its own"],
-              ["Range of expression", "Small", "Huge — combine any parts", "Fixed list, updated yearly"],
+              ["Looks the same everywhere", "Yes", "Mostly (font-dependent)", "No: each platform draws its own"],
+              ["Range of expression", "Small", "Huge: combine any parts", "Fixed list, updated yearly"],
             ],
           },
           {
             type: "p",
-            text: "The key advantage of kaomoji is that they are open-ended. Emoji come from a fixed list approved by the Unicode Consortium, but anyone can invent a new kaomoji by swapping eyes, mouths, or arms. That is why libraries hold thousands of them — see the [text faces](/text-faces/) collection — and why you can build your own with the [kaomoji generator](/kaomoji-generator/).",
+            text: "The key advantage of kaomoji is that they are open-ended. Emoji come from a fixed list approved by the Unicode Consortium, but anyone can invent a new kaomoji by swapping eyes, mouths, or arms. That is why libraries hold thousands of them (see the [text faces](/text-faces/) collection), and why you can build your own with the [kaomoji generator](/kaomoji-generator/).",
           },
         ],
       },
@@ -367,7 +367,7 @@ export const guides: Guide[] = [
           },
           {
             type: "p",
-            text: "Want to start using them? Browse by mood — [cute kaomoji](/cute-kaomoji/) is the most popular place to begin — or read our guide on [how to type kaomoji](/guides/how-to-type-kaomoji/) on your phone or computer.",
+            text: "Want to start using them? Browse by mood ([cute kaomoji](/cute-kaomoji/) is the most popular place to begin) or read our guide on [how to type kaomoji](/guides/how-to-type-kaomoji/) on your phone or computer.",
           },
         ],
       },
@@ -452,12 +452,12 @@ export const guides: Guide[] = [
           {
             type: "list",
             items: [
-              "‿ — a gentle curve: soft, sweet smile.",
-              "▽ — open and wide: laughing or excited.",
-              "ω — a cat-like mouth: playful, smug, or cute. It is also the 'w' in [UwU](/uwu-kaomoji/).",
-              "□ — a square, open mouth: shouting or shock.",
-              "﹏ — wavy: wobbly, upset, about to cry.",
-              "ᴥ — a little snout: animals, especially [bears](/bear-kaomoji/).",
+              "‿, a gentle curve: soft, sweet smile.",
+              "▽, open and wide: laughing or excited.",
+              "ω, a cat-like mouth: playful, smug, or cute. It is also the 'w' in [UwU](/uwu-kaomoji/).",
+              "□, a square, open mouth: shouting or shock.",
+              "﹏, wavy: wobbly, upset, about to cry.",
+              "ᴥ, a little snout: animals, especially [bears](/bear-kaomoji/).",
             ],
           },
         ],
@@ -680,15 +680,15 @@ export const guides: Guide[] = [
     slug: "kaomoji-in-discord",
     title: "How to Use Kaomoji in Discord Without Breaking Them",
     shortTitle: "Kaomoji in Discord",
-    titleSegment: "Kaomoji in Discord: Fix Broken Faces & Shrugs",
+    titleSegment: "Kaomoji in Discord: Fix Broken Faces",
     description:
       "Why kaomoji break in Discord (missing arms, italics, auto-emoji) and how to fix them: escaping, inline code, display names, status, and server-friendly faces.",
     intro:
       "Discord reads some of the characters inside kaomoji as formatting. Underscores and asterisks turn into italics, a backslash vanishes, and :) can become an emoji. This guide explains exactly which faces break, why, and the two-second fixes that keep them intact in messages, nicknames, and your profile.",
     face: "¯\\_(ツ)_/¯",
     published: "2026-10-21",
-    updated: "2026-10-21",
-    related: ["/shrug-kaomoji", "/uwu-kaomoji", "/lenny-face", "/table-flip-kaomoji"],
+    updated: "2026-12-23",
+    related: ["/shrug-kaomoji", "/uwu-kaomoji", "/lenny-face", "/table-flip-kaomoji", "/cute-symbols"],
     sections: [
       {
         id: "why-faces-break",
@@ -776,6 +776,24 @@ export const guides: Guide[] = [
           {
             type: "p",
             text: "Short faces work best in names: (•‿•), ʕ•ᴥ•ʔ, and UwU from the [uwu kaomoji](/uwu-kaomoji/) page are all compact and use widely supported characters.",
+          },
+        ],
+      },
+      {
+        id: "channel-names-and-dividers",
+        heading: "Discord channel symbols and text dividers",
+        blocks: [
+          {
+            type: "p",
+            text: "Standard Discord text channels force lowercase letters and hyphens, so complex kaomoji break in channel names. Simple Discord aesthetic symbols and emoji work cleanly as prefixes for channel sections, such as ✧・announcements, ♡・introductions, or ₊˚・general-chat.",
+          },
+          {
+            type: "p",
+            text: "For Discord channel symbols copy and paste accents, stick to single-character Unicode marks like ✧, ♡, ☆, ・, and ╰┈➤ so sidebar labels stay readable on mobile screens. Category headers allow uppercase letters, which makes them the best place for cute symbols and emojis that organize server sections.",
+          },
+          {
+            type: "p",
+            text: "In your About Me box or server welcome rules, Discord text dividers like ‧₊˚✩彡 or ─── ⋆⋅☆⋅⋆ ─── separate sections cleanly without triggering Markdown italics. Keep dividers under 20 characters so they do not wrap onto a second line on phones. Grab more ready-to-copy marks on our [cute symbols](/cute-symbols/) and [border kaomoji](/border-kaomoji/) pages.",
           },
         ],
       },
@@ -930,7 +948,7 @@ export const guides: Guide[] = [
     slug: "kaomoji-for-bios-and-usernames",
     title: "Kaomoji for Bios and Usernames: Instagram, TikTok, X & Discord",
     shortTitle: "Kaomoji for bios",
-    titleSegment: "Kaomoji for Bios and Usernames on Social Media",
+    titleSegment: "Kaomoji for Bios and Usernames: Social Media",
     description:
       "Where kaomoji are allowed on Instagram, TikTok, X, and Discord profiles, how they count toward character limits, and short faces that look good in a bio.",
     intro:
@@ -1126,7 +1144,7 @@ export const guides: Guide[] = [
       {
         question: "Is the 【=◈︿◈=】 face crying or smiling?",
         answer:
-          "It is an emotional, bittersweet face — overwhelmed rather than purely sad. Fans also use 【=◈◡◈=】 when they want an unmistakably smiling version.",
+          "It is an emotional, bittersweet face, overwhelmed rather than purely sad. Fans also use 【=◈◡◈=】 when they want an unmistakably smiling version.",
       },
       {
         question: "Why does the mouth in 【=◈︿◈=】 look different from a normal ^ caret?",
@@ -1144,7 +1162,7 @@ export const guides: Guide[] = [
     slug: "kaomoji-font-and-display",
     title: "Kaomoji Font & Display Guide: Why Faces Look Different on Phone & PC",
     shortTitle: "Kaomoji font & display",
-    titleSegment: "Kaomoji Font & Display Guide (iPhone, Android & PC)",
+    titleSegment: "Kaomoji Font & Display Guide for Phones & PC",
     description:
       "Is there a kaomoji font? Why faces change shape on iPhone, Android, Windows, and Discord, which fonts cover rare symbols, and how to fix empty boxes.",
     intro:
@@ -1160,7 +1178,7 @@ export const guides: Guide[] = [
         blocks: [
           {
             type: "p",
-            text: "A single kaomoji like ヽ(・∀・)ﾉ mixes characters from several alphabets at once: Latin parentheses, Japanese katakana (ヽ, ・, ﾉ), and a mathematical logic symbol (∀). Because no single Western font contains every character in Unicode, your operating system uses font fallback — pulling each symbol from a backup font when the main font does not have it.",
+            text: "A single kaomoji like ヽ(・∀・)ﾉ mixes characters from several alphabets at once: Latin parentheses, Japanese katakana (ヽ, ・, ﾉ), and a mathematical logic symbol (∀). Because no single Western font contains every character in Unicode, your operating system uses font fallback, pulling each symbol from a backup font when the main font does not have it.",
           },
           {
             type: "table",
@@ -1207,7 +1225,7 @@ export const guides: Guide[] = [
           {
             type: "list",
             items: [
-              "Keep the full-width spaces (　) that come with the Copy button on this site — they are the same width as Japanese characters and do not collapse.",
+              "Keep the full-width spaces (　) that come with the Copy button on this site. They are the same width as Japanese characters and do not collapse.",
               "In Discord or Slack, wrap multiline drawings in triple backticks (```) to render them in a fixed-width monospace font.",
               "For single-line inputs like game names, use [Roblox kaomoji](/roblox-kaomoji/) or [classic emoticons](/emoticons/) instead of multi-row art.",
               "Test your bio on both an iPhone and an Android screen if you use long [kaomoji borders](/border-kaomoji/).",
@@ -1243,11 +1261,11 @@ export const guides: Guide[] = [
     slug: "kaomoji-tattoo-ideas",
     title: "Kaomoji Tattoo Ideas: Minimal Text Faces That Age Well on Skin",
     shortTitle: "Kaomoji tattoo ideas",
-    titleSegment: "Kaomoji Tattoo Ideas ( ; ; ) Minimal Designs & Tips",
+    titleSegment: "Kaomoji Tattoo Ideas ( ; ; ) Minimal Designs",
     description:
       "Kaomoji tattoo ideas to show your artist: minimal crying faces ( ; ; ), Porter Robinson 【=◈︿◈=】, tiny cats, plus sizing and placement tips so fine lines last.",
     intro:
-      "Small text-face tattoos have become a favorite fine-line style — from the minimal crying face ( ; ; ) and Porter Robinson's 【=◈︿◈=】 to tiny cats and shrugs on a wrist or ankle. Because tattoo ink spreads slightly under the skin as it heals and ages, not every kaomoji that looks crisp on a phone screen makes a good tattoo. Here are the designs that translate best to ink and how to prepare them for your artist.",
+      "Small text-face tattoos have become a favorite fine-line style, from the minimal crying face ( ; ; ) and Porter Robinson's 【=◈︿◈=】 to tiny cats and shrugs on a wrist or ankle. Tattoo ink spreads slightly under the skin as it heals and ages. Because of this, not every kaomoji that looks crisp on a phone screen makes a good tattoo. Here are the designs that translate best to ink and how to prepare them for your artist.",
     face: "( ; ; )",
     published: "2026-10-24",
     updated: "2026-10-24",
@@ -1282,7 +1300,7 @@ export const guides: Guide[] = [
         blocks: [
           {
             type: "p",
-            text: "Over the years, every tattoo line spreads a little as the ink settles in the skin. If two tiny marks (like the dots inside a semicolon ; or the slashes in a blush //) are inked less than two millimeters apart, they can fuse into a single blob. Where you put the tattoo matters just as much as how big it is:",
+            text: "Over the years, every tattoo line spreads a little as the ink settles in the skin. Some tiny marks sit very close together, like the dots inside a semicolon ; or the slashes in a blush //. If they are inked less than two millimeters apart, they can fuse into a single blob. Where you put the tattoo matters just as much as how big it is:",
           },
           {
             type: "table",
@@ -1308,9 +1326,9 @@ export const guides: Guide[] = [
           {
             type: "list",
             items: [
-              "Copy the literal text string from this site AND take a high-resolution screenshot on your phone so the artist sees the exact font proportions you like.",
+              "Copy the literal text string from this site. Also take a high-resolution screenshot on your phone so the artist sees the exact font proportions you like.",
               "Tell your artist whether you want a monoline typewriter look (even line weight everywhere) or a calligraphy/brush look (tapered parentheses).",
-              "Let the artist widen the gaps between eyes, cheeks, and brackets by 15–20% on the stencil — what looks slightly spaced out on stencil paper heals at the right proportion on skin.",
+              "Let the artist widen the gaps between eyes, cheeks, and brackets by 15–20% on the stencil, because what looks slightly spaced out on stencil paper heals at the right proportion on skin.",
               "Check the stencil in a mirror with your arm or leg relaxed in its natural resting posture before the needle starts.",
             ],
           },
@@ -1326,12 +1344,12 @@ export const guides: Guide[] = [
       {
         question: "How small can a kaomoji tattoo be?",
         answer:
-          "For a simple five-character face like (•‿•) or ( ; ; ), about 1 inch (2.5 cm) wide is the safe minimum so the eyes and mouth do not blur together as the ink ages. Wider faces with arms or brackets look better at 1.5 to 2 inches.",
+          "For a simple five-character face like (•‿•) or ( ; ; ), about 1 inch (2.5 cm) wide is the safe minimum. Below that, the eyes and mouth can blur together as the ink ages. Wider faces with arms or brackets look better at 1.5 to 2 inches.",
       },
       {
         question: "Should my artist trace a computer font directly?",
         answer:
-          "Use the font as a starting point, but let your artist redraw it with uniform single-needle line weights and slightly wider spacing between tiny dots and slashes so it heals cleanly.",
+          "Use the font as a starting point, but let your artist redraw it with uniform single-needle line weights. Ask for slightly wider spacing between tiny dots and slashes so it heals cleanly.",
       },
       {
         question: "Do finger kaomoji tattoos last?",
@@ -1344,7 +1362,7 @@ export const guides: Guide[] = [
     slug: "kaomoji-soft-copy",
     title: "Soft Kaomoji Copy and Paste: Pastel, Coquette & Cozy Bio Faces",
     shortTitle: "Soft kaomoji copy",
-    titleSegment: "Soft Kaomoji Copy and Paste (˶ᵔ ᵕ ᵔ˶) Pastel Faces",
+    titleSegment: "Soft Kaomoji Copy and Paste (˶ᵔ ᵕ ᵔ˶) Pastel",
     description:
       "Soft kaomoji copy and paste guide: gentle pastel faces (˶ᵔ ᵕ ᵔ˶), bunny ears ꒰ᐢ. .ᐢ꒱, angel wings, and soft bio dividers for Instagram, TikTok, and Discord.",
     intro:

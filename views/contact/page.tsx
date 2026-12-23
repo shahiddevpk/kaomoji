@@ -33,7 +33,7 @@ export default function ContactPage() {
       <h2 className="type-h2 text-foreground">What you can send</h2>
       <ul className="list-disc space-y-2 pl-5">
         <li>
-          <strong className="text-foreground">Face suggestions</strong> — a
+          <strong className="text-foreground">Face suggestions</strong>: a
           kaomoji, text face, or symbol you would like added. Paste the face
           and say which page it belongs on, for example{" "}
           <Link href="/happy-kaomoji/" className={emailLink}>
@@ -46,16 +46,16 @@ export default function ContactPage() {
           .
         </li>
         <li>
-          <strong className="text-foreground">Corrections</strong> — a face in
+          <strong className="text-foreground">Corrections</strong>: a face in
           the wrong mood, a wrong meaning, or a typo in an explanation.
         </li>
         <li>
-          <strong className="text-foreground">Display problems</strong> — a
+          <strong className="text-foreground">Display problems</strong>: a
           face that shows as boxes, breaks across lines, or copies incorrectly.
         </li>
         <li>
-          <strong className="text-foreground">Rights or removal requests</strong>{" "}
-          — if you believe content on the site should not be here.
+          <strong className="text-foreground">Rights or removal requests</strong>{": "}
+          if you believe content on the site should not be here.
         </li>
       </ul>
 
@@ -81,7 +81,7 @@ export default function ContactPage() {
       <h2 className="type-h2 text-foreground">What we cannot do by email</h2>
       <p>
         We cannot recover faces you copied hours ago from clipboard history, fix
-        how a third-party app renders Unicode, or add account features — there are
+        how a third-party app renders Unicode, or add account features, because there are
         no logins on pastekaomoji.com. For browsing tips, start with the{" "}
         <Link href="/guides/" className={emailLink}>
           guides page

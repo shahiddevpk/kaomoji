@@ -14,7 +14,7 @@ export const posts3: BlogPost[] = [
     title: "Giving Tuesday and Small Business Saturday Posts with Kaomoji",
     titleSegment: "Giving Tuesday & Small Business Saturday",
     description:
-      "Giving Tuesday posts and Small Business Saturday captions with kaomoji to copy: donation asks, thank-yous, shop shout-outs, and short messages for your followers.",
+      "Giving Tuesday posts and Small Business Saturday captions with kaomoji to copy: donation asks, thank-yous, shop shout-outs, and short messages for followers.",
     intro:
       "Right after Thanksgiving weekend, the focus moves from shopping to giving. Small Business Saturday is on November 28 in 2026, and Giving Tuesday is on December 1. Below are short posts you can copy for both, whether you run a shop, a charity, or just want to point friends to a good cause. There are also tips on writing a post people actually share, and a few mistakes to avoid.",
     face: "(づ｡◕‿‿◕｡)づ💝",
@@ -197,7 +197,7 @@ export const posts3: BlogPost[] = [
   {
     slug: "winter-solstice-and-yule-messages-with-kaomoji",
     title: "Winter Solstice and Yule Messages with Kaomoji",
-    titleSegment: "Winter Solstice & Yule Messages to Copy",
+    titleSegment: "Winter Solstice & Yule Messages with Kaomoji",
     description:
       "Winter solstice and Yule messages with kaomoji to copy: short greetings, candle and sun captions, and cozy texts for the longest night of the year.",
     intro:
@@ -382,7 +382,7 @@ export const posts3: BlogPost[] = [
   {
     slug: "kwanzaa-messages-with-kaomoji",
     title: "Kwanzaa Messages with Kaomoji: Greetings for All Seven Days",
-    titleSegment: "Kwanzaa Messages & Greetings to Copy",
+    titleSegment: "Kwanzaa Messages & Greetings with Kaomoji",
     description:
       "Kwanzaa messages with kaomoji for each of the seven days: Heri za Kwanzaa greetings, the seven principles, and warm texts for family and friends.",
     intro:
@@ -565,7 +565,7 @@ export const posts3: BlogPost[] = [
   {
     slug: "japanese-year-end-bonenkai-and-omisoka-with-kaomoji",
     title: "Japanese Year-End with Kaomoji: Bonenkai, Omisoka and New Year Cards",
-    titleSegment: "Japanese Year-End: Bonenkai & Omisoka",
+    titleSegment: "Japanese Year-End Kaomoji: Bonenkai, Omisoka",
     description:
       "Japanese year-end customs with kaomoji: bonenkai parties, Omisoka and toshikoshi soba, New Year cards, plus messages to copy in English and Japanese.",
     intro:
@@ -768,7 +768,7 @@ export const posts3: BlogPost[] = [
   {
     slug: "end-of-year-thank-you-messages-for-work-with-kaomoji",
     title: "End-of-Year Thank-You Messages for Work with Kaomoji",
-    titleSegment: "End-of-Year Work Thank-You Messages",
+    titleSegment: "End-of-Year Thank-You Messages with Kaomoji",
     description:
       "End-of-year thank-you messages for coworkers, your boss, clients and your team, with light kaomoji options that stay professional. Copy and send in one tap.",
     intro:

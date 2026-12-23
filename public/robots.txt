@@ -7,9 +7,8 @@ User-agent: Google-Display-Ads-Bot
 User-agent: AdsBot-Google
 User-agent: AdsBot-Google-Mobile
 Allow: /
-# Thin pagination slices — same template, no unique education. Keep them
-# for people; do not send them to site review or ad classification.
-Disallow: /*/page/
+# Pagination slices (/<category>/page/<n>/) stay crawlable on purpose:
+# they carry noindex, follow, and crawlers must be able to read that tag.
 Disallow: /search
 Disallow: /api/
 Disallow: /search-data/
@@ -20,7 +19,6 @@ Allow: /
 Disallow: /search
 Disallow: /api/
 Disallow: /search-data/
-Disallow: /*/page/
 Disallow: /*?*q=
 Disallow: /*?*tag=
 Disallow: /*?*filter=

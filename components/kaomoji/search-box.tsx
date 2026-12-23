@@ -216,7 +216,7 @@ function SearchBox__impl({
             aria-controls={
               isHeader && searching ? `${searchId}-results` : undefined
             }
-            className="min-h-11 w-full min-w-0 rounded-full border border-border bg-card px-4 text-base text-foreground shadow-[var(--shadow-sm)] outline-none transition-colors focus-visible:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
+            className="min-h-11 w-full min-w-0 rounded-full border border-[var(--control-border)] bg-card px-4 text-base text-foreground shadow-[var(--shadow-sm)] outline-none transition-colors focus-visible:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring"
           />
           {query ? (
             <button

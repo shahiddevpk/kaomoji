@@ -1,4 +1,6 @@
 import Link from "@/components/link";
+import { monthYearLabel, pageLastModified } from "@/lib/content-dates";
+import { getPage } from "@/lib/site";
 
 /**
  * Hand-written, page-specific extras for the three newer hubs: ready-to-send
@@ -11,8 +13,6 @@ type Extras = {
   symbols: { s: string; m: string }[];
   cluster: { href: string; anchor: string; why: string }[];
 };
-
-const UPDATED = "November 2026";
 
 const EXTRAS: Record<string, Extras> = {
   "/sweat-kaomoji": {
@@ -121,13 +121,18 @@ export function HubExtras({ path }: { path: string }) {
         <ul className="mt-3 space-y-2 type-meta leading-6">
           {x.cluster.map((c) => (
             <li key={c.href}>
-              <Link href={c.href} className="font-medium text-primary underline underline-offset-2">{c.anchor}</Link> — {c.why}
+              <Link href={c.href} className="font-medium text-primary underline underline-offset-2">{c.anchor}</Link>: {c.why}
             </li>
           ))}
         </ul>
       </section>
       <p className="mt-10 type-meta text-muted">
-        Updated {UPDATED} · Faces checked by the PasteKaomoji team. <Link href="/about/" className="underline underline-offset-2">About us</Link>
+        Updated{
+          " "
+        }
+        <time dateTime={pageLastModified(getPage(path))}>
+          {monthYearLabel(pageLastModified(getPage(path)))}
+        </time>{" "}· Faces checked by the PasteKaomoji team. <Link href="/about/" className="underline underline-offset-2">About us</Link>
       </p>
     </>
   );

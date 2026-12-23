@@ -23,27 +23,29 @@ export function LearnSection({
     ? learnMore.split(/\n\n+/).map((p) => p.trim()).filter(Boolean)
     : [];
 
+  // A learnMore block that starts with "## " renders as an H3 subheading.
+  const renderBlock = (para: string, className: string, key: string) =>
+    para.startsWith("## ") ? (
+      <h3 key={key} className="mt-6 type-h3 text-foreground">
+        <ProseLinks text={para.slice(3).trim()} />
+      </h3>
+    ) : (
+      <p key={key} className={className}>
+        <ProseLinks text={para} />
+      </p>
+    );
+
   return (
     <section className="mt-10 max-w-2xl" aria-labelledby="learn-heading">
       <h2 id="learn-heading" className="type-h2">
         {heading}
       </h2>
-      {definitionParagraphs.map((para) => (
-        <p
-          key={para.slice(0, 48)}
-          className="mt-3 type-body text-muted whitespace-pre-line"
-        >
-          <ProseLinks text={para} />
-        </p>
-      ))}
-      {learnMoreParagraphs.map((para) => (
-        <p
-          key={para.slice(0, 48)}
-          className="mt-3 type-meta leading-7 whitespace-pre-line"
-        >
-          <ProseLinks text={para} />
-        </p>
-      ))}
+      {definitionParagraphs.map((para) =>
+        renderBlock(para, "mt-3 type-body text-muted whitespace-pre-line", para.slice(0, 48)),
+      )}
+      {learnMoreParagraphs.map((para) =>
+        renderBlock(para, "mt-3 type-meta leading-7 whitespace-pre-line", para.slice(0, 48)),
+      )}
     </section>
   );
 }

@@ -20,7 +20,7 @@ export const FACE_MEANINGS: FaceMeaning[] = [
     id: "meaning-cute",
     face: "(◕‿◕✿)",
     name: "Cute",
-    meaning: "Sweet, soft, and kawaii — a gentle smile.",
+    meaning: "Sweet, soft, and kawaii: a gentle smile.",
     anatomy: "◕ are big shiny eyes, ‿ is a small smile, and ✿ is a flower hair clip.",
   },
   {
@@ -34,7 +34,7 @@ export const FACE_MEANINGS: FaceMeaning[] = [
     id: "meaning-tableflip",
     face: "(╯°□°)╯︵ ┻━┻",
     name: "Table flip",
-    meaning: "Rage, frustration, or 'I give up' — usually as a joke.",
+    meaning: "Rage, frustration, or 'I give up', usually as a joke.",
     anatomy: "╯ ╯ are raised arms, °□° is a shocked shouting face, ︵ is motion, ┻━┻ is the flipped table.",
   },
   {
@@ -69,14 +69,14 @@ export const FACE_MEANINGS: FaceMeaning[] = [
     id: "meaning-cat",
     face: "(=^･ω･^=)",
     name: "Cat",
-    meaning: "A cute cat — playful, curious, or just 'nya'.",
+    meaning: "A cute cat: playful, curious, or just 'nya'.",
     anatomy: "^ ^ are ears, = = are whiskers, and ω is a little cat mouth.",
   },
   {
     id: "meaning-bear",
     face: "ʕ•ᴥ•ʔ",
     name: "Bear",
-    meaning: "A friendly little bear — cozy and cute.",
+    meaning: "A friendly little bear: cozy and cute.",
     anatomy: "ʕ ʔ are round bear ears, • are eyes, and ᴥ is the snout.",
   },
   {
@@ -101,7 +101,7 @@ export const DEVICE_GUIDES: DeviceGuide[] = [
   {
     device: "Windows 10 & 11",
     steps:
-      "Press Win + . (period) or Win + ; to open the emoji panel, then click the ;-) kaomoji tab. It holds a short built-in list — copy from this site for the full library.",
+      "Press Win + . (period) or Win + ; to open the emoji panel, then click the ;-) kaomoji tab. It holds a short built-in list. Copy from this site for the full library.",
   },
   {
     device: "Mac",

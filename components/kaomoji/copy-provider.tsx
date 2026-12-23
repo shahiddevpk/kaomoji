@@ -89,14 +89,19 @@ function startFlash(id: string, state: "copied" | "error", label: string) {
   }, FLASH_MS);
 }
 
-/** Grid cards omit data-copy-id; id is derived from aria-describedby="face-<id>". */
+/**
+ * Grid cards omit data-copy-id; id is derived from aria-describedby="face-<id>"
+ * or "<scope>-face-<id>" when a grid sets idPrefix (related faces, search results).
+ */
 const GRID_COPY = ".kaomoji-card .kaomoji-copy[aria-describedby]";
 function copyIdOf(el: Element): string | null {
   const id = el.getAttribute("data-copy-id");
   if (id) return id;
   if (!el.matches(GRID_COPY)) return null;
   const d = el.getAttribute("aria-describedby") ?? "";
-  return d.startsWith("face-") ? d.slice(5) : null;
+  if (d.startsWith("face-")) return d.slice(5);
+  const scoped = d.indexOf("-face-");
+  return scoped > 0 ? d.slice(scoped + 6) : null;
 }
 
 function mirrorFlashToDom(flash: CopyFlash | null) {
@@ -117,11 +122,14 @@ function mirrorFlashToDom(flash: CopyFlash | null) {
 
   if (!flash) return;
 
-  document
-    .querySelectorAll(
-      `[data-copy-id="${CSS.escape(flash.id)}"], .kaomoji-card .kaomoji-copy[aria-describedby="face-${CSS.escape(flash.id)}"]`,
-    )
-    .forEach((node) => {
+  const flashTargets = [
+    ...document.querySelectorAll(`[data-copy-id="${CSS.escape(flash.id)}"]`),
+    // Match by parsed id so scoped grids ("<scope>-face-<id>") flash too.
+    ...[...document.querySelectorAll(GRID_COPY)].filter(
+      (node) => copyIdOf(node) === flash.id,
+    ),
+  ];
+  flashTargets.forEach((node) => {
       if (!(node instanceof HTMLElement)) return;
       if (!node.hasAttribute("data-copy-label-original")) {
         node.setAttribute(

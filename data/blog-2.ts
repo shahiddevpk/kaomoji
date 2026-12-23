@@ -11,7 +11,7 @@ export const posts2: BlogPost[] = [
     title: "Thanksgiving Emoji and Kaomoji: Captions, Combos & Group Chat Ideas",
     titleSegment: "Thanksgiving Emoji & Kaomoji Captions",
     description:
-      "Thanksgiving emoji and kaomoji to copy: what each harvest emoji means, ready-made emoji plus kaomoji combos, social captions, and Friendsgiving group chat ideas.",
+      "Thanksgiving emoji and kaomoji to copy: what each harvest emoji means, ready-made emoji plus kaomoji combos, social captions, and Friendsgiving chat ideas.",
     intro:
       "Thanksgiving posts look best when a picture emoji and a text face work together. The emoji sets the scene, and the kaomoji adds the feeling. Below you will find what each harvest emoji means, pairs you can copy in one tap, captions for photos, and short lines for group chats.",
     face: "🦃(๑˃ᴗ˂)🍂",

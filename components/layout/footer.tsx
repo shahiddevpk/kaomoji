@@ -5,7 +5,7 @@ import { pages, pagesByGroup, siteConfig, type SitePage } from "@/lib/site";
 
 /** Descriptive anchor text: heading without trailing face glyphs. */
 function anchorText(heading: string): string {
-  return heading.replace(/\s*[(¯♡].*$/, "").replace(/\s+—.*$/, "").trim() || heading;
+  return heading.replace(/\s*[(¯♡].*$/, "").replace(/\s+[:\u2014].*$/, "").trim() || heading;
 }
 
 const linkClass =
@@ -52,7 +52,7 @@ export function Footer() {
           <p className="type-h3 text-foreground">{siteConfig.siteName} (◕‿◕)</p>
           <p className="mt-2 type-meta leading-6">
             A free library of kaomoji, Japanese emoticons, text faces, emoticons,
-            and cute symbols — sorted by mood, copied in one tap.
+            and cute symbols, sorted by mood, copied in one tap.
           </p>
         </div>
 

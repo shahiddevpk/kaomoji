@@ -53,14 +53,14 @@ export const PAGE_MEANINGS: Record<string, PageMeaning[]> = {
   ],
   "/sorry-kaomoji": [
     { face: "m(_ _)m", name: "Deep bow", meaning: "A sincere apology.", parts: "Hands (m) on the floor and a head bowed so low only _ _ shows." },
-    { face: "orz", name: "On my knees", meaning: "Deep regret or defeat.", parts: "o is the head, r the arms, z the folded legs — seen from the side." },
+    { face: "orz", name: "On my knees", meaning: "Deep regret or defeat.", parts: "o is the head, r the arms, z the folded legs, seen from the side." },
     { face: "(｡•́︿•̀｡)", name: "Sad sorry", meaning: "I feel bad about it.", parts: "Sloped eyes and a ︿ frown; ｡ are soft cheeks." },
-    { face: "(>_<) my bad", name: "My bad", meaning: "A light, everyday oops.", parts: "> < are squeezed eyes — a wince at your own mistake." },
+    { face: "(>_<) my bad", name: "My bad", meaning: "A light, everyday oops.", parts: "> < are squeezed eyes, a wince at your own mistake." },
   ],
   "/thanksgiving-kaomoji": [
     { face: "🦃(◕ᴗ◕)🦃", name: "Happy turkey", meaning: "Happy Thanksgiving.", parts: "A bright ◕ᴗ◕ smile between two 🦃 turkeys." },
     { face: "🥧(๑´ڡ`๑)", name: "Pie time", meaning: "So tasty.", parts: "ڡ is a tongue licking the lips; ๑ are cheeks." },
-    { face: "(人´∀`)🙏 thankful", name: "Thankful", meaning: "Grateful for the day.", parts: "人 is pressed hands — the shape of thanks." },
+    { face: "(人´∀`)🙏 thankful", name: "Thankful", meaning: "Grateful for the day.", parts: "人 is pressed hands, the shape of thanks." },
     { face: "(｡-_-｡)zzZ 🦃", name: "Food coma", meaning: "Too full, need a nap.", parts: "Closed - eyes and zzZ snoring after the turkey." },
   ],
   "/food-kaomoji": [
@@ -77,7 +77,7 @@ export const PAGE_MEANINGS: Record<string, PageMeaning[]> = {
   ],
   "/flower-kaomoji": [
     { face: "(✿◠‿◠)", name: "Flower smile", meaning: "Sweet and gentle.", parts: "✿ is a flower tucked by the face like a hair clip." },
-    { face: "(◕‿◕✿)", name: "Flower in hair", meaning: "Cute and cheerful.", parts: "✿ sits on the side of the head — a flower hair pin." },
+    { face: "(◕‿◕✿)", name: "Flower in hair", meaning: "Cute and cheerful.", parts: "✿ sits on the side of the head, like a flower hair pin." },
     { face: "❀(*´▽`*)❀", name: "Blossom cheer", meaning: "Happy spring mood.", parts: "❀ blossoms frame a beaming face." },
     { face: "(｡♡‿♡｡)🌸", name: "Sakura love", meaning: "Loving cherry blossom season.", parts: "♡ eyes and a 🌸 sakura flower." },
   ],
@@ -97,7 +97,7 @@ export const PAGE_MEANINGS: Record<string, PageMeaning[]> = {
     { face: "m(_ _)m", name: "Deep bow", meaning: "Respect, thanks, or apology.", parts: "m m are hands on the floor; _ _ is the bowed head." },
     { face: "(シ_ _)シ", name: "Bow with hands", meaning: "Polite bow.", parts: "シ shapes are hands placed on the ground." },
     { face: "<(_ _)>", name: "Standing bow", meaning: "A formal greeting bow.", parts: "< > are arms at the sides while the head lowers." },
-    { face: "orz", name: "Dogeza", meaning: "Kneeling — deepest apology or defeat.", parts: "o head, r arms, z legs: a person on hands and knees." },
+    { face: "orz", name: "Dogeza", meaning: "Kneeling: deepest apology or defeat.", parts: "o head, r arms, z legs: a person on hands and knees." },
   ],
   "/pout-kaomoji": [
     { face: "(￣ヘ￣)", name: "Hmph", meaning: "Sulking, mildly annoyed.", parts: "Flat ￣ eyes and a ヘ downturned mouth." },
@@ -106,13 +106,13 @@ export const PAGE_MEANINGS: Record<string, PageMeaning[]> = {
     { face: "(¬､¬)", name: "Side-eye sulk", meaning: "Not talking to you.", parts: "¬ eyes look away; ､ is a tiny frown." },
   ],
   "/japanese-emoticons": [
-    { face: "(^_^)", name: "Classic smile", meaning: "Happy — the original Japanese emoticon.", parts: "^ ^ are smiling closed eyes; read upright, not sideways." },
+    { face: "(^_^)", name: "Classic smile", meaning: "Happy: the original Japanese emoticon.", parts: "^ ^ are smiling closed eyes; read upright, not sideways." },
     { face: "(´・ω・`)", name: "Shobon", meaning: "Disappointed or deflated.", parts: "´ ` are drooping brows; ω is a small mouth." },
     { face: "(＾▽＾)", name: "Big grin", meaning: "Very happy.", parts: "Full-width ＾ eyes and a ▽ open mouth." },
     { face: "(-_-;)", name: "Sweat drop", meaning: "Awkward or exasperated.", parts: "; is a sweat drop borrowed from manga." },
   ],
   "/confused-kaomoji": [
-    { face: "(・・?)", name: "Head tilt", meaning: "Puzzled — 'wait, what?'", parts: "Dot eyes stare blankly while the ? floats beside the head like a thought." },
+    { face: "(・・?)", name: "Head tilt", meaning: "Puzzled: 'wait, what?'", parts: "Dot eyes stare blankly while the ? floats beside the head like a thought." },
     { face: "(⊙_☉)", name: "Mismatched eyes", meaning: "Something does not add up.", parts: "One ⊙ and one ☉ eye look in different directions, showing a brain trying to process." },
     { face: "(￣ω￣;)", name: "Awkward confusion", meaning: "Unsure and a little uncomfortable.", parts: "Flat ￣ eyes and the ; sweat drop add awkwardness to the confusion." },
     { face: "ヽ(゜～゜o)ノ", name: "Clueless arms", meaning: "No idea what is going on.", parts: "Raised ヽ ノ arms and a wavy ～ mouth show helpless bewilderment." },
@@ -126,7 +126,7 @@ export const PAGE_MEANINGS: Record<string, PageMeaning[]> = {
   "/birthday-kaomoji": [
     { face: "ヽ(°〇°)ﾉ🎂", name: "Cake surprise", meaning: "Excited birthday cheer.", parts: "Wide 〇 mouth and raised arms celebrate the 🎂 cake." },
     { face: "\\(★ω★)/", name: "Star-eyed celebration", meaning: "Big birthday joy.", parts: "★ eyes sparkle and both arms shoot up in a cheer." },
-    { face: "(っ˘ڡ˘ς)🍰", name: "Eating cake", meaning: "Enjoying birthday cake.", parts: "ڡ is a tongue licking the lips — 'yummy'." },
+    { face: "(っ˘ڡ˘ς)🍰", name: "Eating cake", meaning: "Enjoying birthday cake.", parts: "ڡ is a tongue licking the lips, as if saying 'yummy'." },
     { face: "🎉(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧", name: "Party sparkle", meaning: "Throwing confetti for someone.", parts: "ﾉ arms toss *:･ﾟ✧ glitter into the air." },
   ],
   "/shocked-kaomoji": [
@@ -190,7 +190,7 @@ export const PAGE_MEANINGS: Record<string, PageMeaning[]> = {
     { face: "(づ￣ ³￣)づ", name: "Kiss and hug", meaning: "Kisses with a hug.", parts: "³ lips plus づ reaching arms." },
   ],
   "/sparkle-kaomoji": [
-    { face: "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧", name: "Throwing sparkles", meaning: "Magic, joy, celebration.", parts: "ﾉ arms toss *:･ﾟ✧ — the classic sparkle throw." },
+    { face: "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧", name: "Throwing sparkles", meaning: "Magic, joy, celebration.", parts: "ﾉ arms toss *:･ﾟ✧, the classic sparkle throw." },
     { face: "✧･ﾟ: *✧･ﾟ:*", name: "Sparkle trail", meaning: "Decoration or excitement.", parts: "✧ stars and ･ﾟ: dots form a glitter line." },
     { face: "(✿◠‿◠)✧", name: "Sparkly smile", meaning: "Cute and shining.", parts: "✿ is a flower clip; ✧ a twinkle." },
     { face: "(☆▽☆)", name: "Star eyes", meaning: "Dazzled or amazed.", parts: "☆ eyes shine with excitement." },

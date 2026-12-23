@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { guidePath, type Guide } from "@/lib/guides";
 import { siteConfig } from "@/lib/site";
+import { authorRef, publisherRef } from "@/lib/seo";
 import { absoluteUrl, canonicalPath } from "@/lib/utils";
 
 export const OG_IMAGE = {
   url: absoluteUrl("/og.png"),
   width: 1200,
   height: 630,
-  alt: `${siteConfig.siteName} — kaomoji library by mood`,
+  alt: `${siteConfig.siteName}: kaomoji library by mood`,
 };
 
 export const GUIDES_INDEX = {
@@ -82,7 +83,6 @@ export function guideBreadcrumbJsonLd(guide?: Guide) {
 }
 
 export function guideArticleJsonLd(guide: Guide) {
-  const org = { "@type": "Organization", name: siteConfig.siteName, url: absoluteUrl("/") };
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -91,8 +91,8 @@ export function guideArticleJsonLd(guide: Guide) {
     image: OG_IMAGE.url,
     datePublished: guide.published,
     dateModified: guide.updated,
-    author: org,
-    publisher: { ...org, logo: { "@type": "ImageObject", url: absoluteUrl("/apple-touch-icon.png") } },
+    author: authorRef(),
+    publisher: publisherRef(),
     mainEntityOfPage: absoluteUrl(guidePath(guide)),
   };
 }

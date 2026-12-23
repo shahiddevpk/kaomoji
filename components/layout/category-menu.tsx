@@ -55,7 +55,7 @@ function CategoryMenu__impl({
                     onClick={onNavigate}
                     aria-current={active ? "page" : undefined}
                     className={cn(
-                      "inline-flex min-h-10 items-center text-sm font-medium transition-colors hover:text-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
+                      "inline-flex min-h-11 items-center text-sm font-medium transition-colors hover:text-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
                       active ? "font-semibold text-foreground" : "text-link",
                     )}
                   >
@@ -86,7 +86,7 @@ function CategoryMenu__impl({
                       onClick={onNavigate}
                       aria-current={active ? "page" : undefined}
                       className={cn(
-                        "inline-flex min-h-10 items-center text-sm transition-colors hover:text-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
+                        "inline-flex min-h-11 items-center text-sm transition-colors hover:text-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring",
                         active ? "font-medium text-link" : "text-muted",
                       )}
                     >

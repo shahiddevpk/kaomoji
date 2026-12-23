@@ -29,7 +29,7 @@ export function CategoryFacesToolbar({
 
   const hint =
     total > items.length || safePage > 1
-      ? " — use search in the header for the full set"
+      ? ". Use search in the header for the full set"
       : " in this set";
 
   return (

@@ -126,7 +126,7 @@ export function CollectionView({
       <LazyRecentlyCopied />
 
       <p className="mt-6 type-meta">
-        {total} items in {sections.length} groups — tap Copy on any one.
+        {total} items in {sections.length} groups. Tap Copy on any one.
       </p>
 
       {sections.map((s) => (

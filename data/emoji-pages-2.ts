@@ -250,61 +250,49 @@ export const emojiCollections2: Record<Emoji2Key, CollectionSection[]> = {
 
   "symbols-copy-paste": [
     {
-      id: "hearts",
-      heading: "Heart symbols",
-      intro:
-        "Text hearts, not emoji. They take the color of the surrounding text and work in usernames, bios, and documents.",
-      layout: "grid",
-      items: [g("♡"), g("♥"), g("❤"), g("❥"), g("❣"), g("❦"), g("❧"), g("☙"), g("ღ")],
-    },
-    {
-      id: "stars",
-      heading: "Star and sparkle symbols",
-      intro: "Solid, outline, and four-pointed stars. Great as decoration at the ends of a name or line.",
-      layout: "grid",
-      items: [g("★"), g("☆"), g("✦"), g("✧"), g("✩"), g("✪"), g("✫"), g("✬"), g("✯"), g("⋆"), g("✶"), g("✷")],
-    },
-    {
       id: "arrows",
       heading: "Arrow symbols",
-      intro: "Arrows for lists, directions, and styled text. They work in most fonts.",
+      intro: "Arrows for lists, directions, links, and steps in instructions. They work in most fonts.",
       layout: "grid",
-      items: [g("→"), g("←"), g("↑"), g("↓"), g("↔"), g("⇒"), g("⇐"), g("➜"), g("➤"), g("➔"), g("↳"), g("↩")],
-    },
-    {
-      id: "math",
-      heading: "Math and copyright symbols",
-      intro: "Everyday symbols that are awkward to type: copyright, trademark, degree, and common math signs.",
-      layout: "table",
-      column: "Symbol",
-      items: [
-        e("©", "Copyright"),
-        e("®", "Registered trademark"),
-        e("™", "Trademark"),
-        e("°", "Degree (temperature or angle)"),
-        e("±", "Plus or minus"),
-        e("≈", "Approximately equal"),
-        e("≠", "Not equal"),
-        e("≤", "Less than or equal"),
-        e("≥", "Greater than or equal"),
-        e("∞", "Infinity"),
-        e("√", "Square root"),
-        e("π", "Pi"),
-      ],
+      items: [g("→"), g("←"), g("↑"), g("↓"), g("↔"), g("⇒"), g("⇐"), g("➜"), g("➤"), g("➔"), g("↳"), g("↩"), g("↕"), g("⇗"), g("↵"), g("➡")],
     },
     {
       id: "check",
-      heading: "Checkmarks, bullets and dividers",
-      intro: "Symbols for to-do lists, bullets, and clean separators.",
+      heading: "Checkmarks and bullets",
+      intro: "Checkmarks, crosses, boxes, and bullets for to-do lists, forms, and clean lists.",
       layout: "grid",
-      items: [g("✓"), g("✔"), g("✗"), g("✘"), g("☑"), g("☐"), g("•"), g("◦"), g("▪"), g("◆"), g("◇"), g("═══"), g("───"), g("• • •")],
+      items: [g("✓"), g("✔"), g("✗"), g("✘"), g("☑"), g("☐"), g("☒"), g("•"), g("◦"), g("▪"), g("▫"), g("‣"), g("⁃")],
     },
     {
-      id: "music",
-      heading: "Music, weather and misc symbols",
-      intro: "Music notes, weather, and a few fun extras.",
+      id: "math",
+      heading: "Math, copyright and document symbols",
+      intro: "Everyday symbols that are awkward to type: copyright, trademark, section and paragraph marks, degree, and common math signs.",
+      layout: "table",
+      column: "Symbol",
+      items: [e("©", "Copyright"), e("®", "Registered trademark"), e("™", "Trademark"), e("§", "Section sign"), e("¶", "Paragraph mark (pilcrow)"), e("°", "Degree (temperature or angle)"), e("±", "Plus or minus"), e("×", "Multiplication sign"), e("÷", "Division sign"), e("≈", "Approximately equal"), e("≠", "Not equal"), e("≤", "Less than or equal"), e("≥", "Greater than or equal"), e("∞", "Infinity"), e("√", "Square root"), e("π", "Pi"), e("∑", "Sum"), e("∆", "Delta (change)"), e("‰", "Per mille"), e("′", "Prime (feet or minutes)"), e("″", "Double prime (inches or seconds)")],
+    },
+    {
+      id: "currency",
+      heading: "Currency and fraction symbols",
+      intro: "Money signs and fractions for prices, invoices, recipes, and spreadsheets.",
+      layout: "table",
+      column: "Symbol",
+      items: [e("$", "Dollar"), e("€", "Euro"), e("£", "Pound sterling"), e("¥", "Yen or yuan"), e("¢", "Cent"), e("₹", "Indian rupee"), e("₩", "Korean won"), e("½", "One half"), e("¼", "One quarter"), e("¾", "Three quarters"), e("⅓", "One third"), e("⅔", "Two thirds")],
+    },
+    {
+      id: "punctuation",
+      heading: "Dashes, quotes and punctuation marks",
+      intro: "Proper dashes, ellipsis, quotation marks, and footnote signs for writing and documents.",
+      layout: "table",
+      column: "Symbol",
+      items: [e("–", "En dash (ranges, like 9–5)"), e("…", "Ellipsis"), e("«", "Left guillemet"), e("»", "Right guillemet"), e("“", "Left double quote"), e("”", "Right double quote"), e("‘", "Left single quote"), e("’", "Right single quote or apostrophe"), e("№", "Numero sign"), e("†", "Dagger (footnote)"), e("‡", "Double dagger (footnote)")],
+    },
+    {
+      id: "simple",
+      heading: "Simple hearts, stars and music notes",
+      intro: "A few plain hearts, stars, and music notes for quick labels and ratings. For decorative bio hearts, sparkles, flowers, and bows, see the cute symbols page.",
       layout: "grid",
-      items: [g("♪"), g("♫"), g("♬"), g("☀"), g("☁"), g("☂"), g("❄"), g("☃"), g("☾"), g("☮"), g("☯"), g("✿"), g("❀"), g("✈")],
+      items: [g("♡"), g("♥"), g("★"), g("☆"), g("♪"), g("♫")],
     },
   ],
 };
@@ -466,7 +454,7 @@ export const emojiPages2: SitePage[] = [
     definition:
       "These are the emoji people choose for sweetness, softness, and affection: pleading eyes, blushing faces, small animals, ribbons, and pastel shapes. They are most popular in chats between friends, captions, and bios with a soft aesthetic.",
     learnMore:
-      "For faces, 🥺 asks nicely or admits something is adorable, 🥹 means touched, and 🥰 shows feeling loved. 😳 is a blush, and 🤗 offers a hug. Together they make most messages sound gentler.\n\nFor decoration, animals like 🐰, 🐻, and 🐼, plus pastel items like 🎀, 🌸, ☁️, and 🍓, set a soft, kawaii mood in a bio. Keep the set small and consistent in color for a clean look.\n\nIf you prefer cute faces made from text, the [cute kaomoji](/cute-kaomoji/) page has the largest set on the site, and [uwu kaomoji](/uwu-kaomoji/) covers the extra-soft style. For decorative lines and borders see [cute symbols](/cute-symbols/), and for hearts in every color use [heart emoji](/heart-emoji/).",
+      "For faces, 🥺 asks nicely or admits something is adorable, 🥹 means touched, and 🥰 shows feeling loved. 😳 is a blush, and 🤗 offers a hug. Together they make most messages sound gentler.\n\nFor decoration, animals like 🐰, 🐻, and 🐼, plus pastel items like 🎀, 🌸, ☁️, and 🍓, set a soft, kawaii mood in a bio. Keep the set small and consistent in color for a clean look.\n\nIf you prefer cute faces made from text, the [cute kaomoji](/cute-kaomoji/) page has the largest set on the site, and [uwu kaomoji](/uwu-kaomoji/) covers the extra-soft style. For decorative lines and borders see [cute symbols](/cute-symbols/), and for hearts in every color use [heart emoji](/heart-emoji/).\n\n## How cute emoji are built behind the scenes\n\nMost cute emoji are single Unicode characters, like 🥺 (U+1F97A, pleading face) or 🌸 (U+1F338, cherry blossom). Some are sequences. 🐻‍❄️, the polar bear, is the bear emoji 🐻 followed by a zero-width joiner (U+200D) and a snowflake ❄️. The joiner is invisible. It tells the device to draw one combined picture instead of two separate emoji.\n\nSkin tone works in a similar way. 🫶🏻 is the heart hands emoji plus a light skin tone modifier. If an app does not support the sequence, it may show the pieces separately, such as 🐻 and ❄️ side by side. That is not a broken paste. It just means that app draws the parts on their own.\n\n## Cute emoji across Apple, Google, and Samsung\n\nEmoji are pictures, so each platform draws them in its own style. 🥺 on an iPhone has a glossy, rounded look, while the same code point on Android looks flatter and slightly different in the eyes. The meaning stays the same, but the feeling can shift a little. A soft 🥹 can look more dramatic on one platform than another.\n\nFor that reason, test a bio on the device most of your friends use, or at least on one other platform. Text faces avoid this problem because they are drawn as characters. If you want the same look everywhere, mix in a face from [uwu kaomoji](/uwu-kaomoji/).\n\n## Cute emoji combinations for chats and bios\n\nA few small pairings cover most sweet moments:\n\nAsking for a favor: \"can you save me a seat please 🥺\"\nFeeling touched: \"you remembered my birthday 🥹 thank you\"\nSoft bio line: \"🌷 books, tea and rainy days ☁️\"\nCute photo caption: \"my little bunny 🐰🎀\"\nCongrats to a friend: \"so proud of you 🥰✨\"\n\nKeep decoration light. Two or three emoji in one bio line look tidy. A long row of pastel symbols can push your name or bio text out of view on small screens. For more picture emoji in one place, see [emoji copy and paste](/emoji-copy-paste/).",
     faqs: [
       faq(
         "What are the cutest emoji?",
@@ -496,22 +484,22 @@ export const emojiPages2: SitePage[] = [
     path: "/symbols-copy-paste",
     label: "Symbols",
     heading: "Symbols Copy and Paste",
-    titleSegment: "Symbols Copy and Paste ★ ♡ → © ✓",
+    titleSegment: "Symbols Copy and Paste: Arrows → © ✓ Math",
     description:
-      "Symbols copy and paste: hearts ♡, stars ★, arrows →, checkmarks ✓, math signs and © ™. Tap Copy and paste them into bios, documents, and usernames.",
+      "Symbols copy and paste for documents and lists: arrows →, checkmarks ✓, math signs, © ® ™, currency, fractions, and quotes. Tap Copy and paste anywhere.",
     intro:
-      "Symbols copy and paste made simple: hearts, stars, arrows, checkmarks, math signs, and copyright marks. Tap Copy and paste it where you need it.",
+      "Practical text symbols to copy and paste: arrows, checkmarks, bullets, math signs, © ® ™, currency, fractions, and quotation marks. Tap Copy and paste it into a document, list, or username. Looking for decorative bio hearts, sparkles, flowers, bows, or dividers? Those live on the cute symbols page.",
     group: "browse",
     howToName: "How to copy and paste a symbol",
     howTo: [
-      "Find the symbol in its group: hearts, stars, arrows, math, checkmarks, or music.",
+      "Find the symbol in its group: arrows, checkmarks, math and copyright, currency, punctuation, or simple hearts and stars.",
       "Tap Copy under the symbol. It is placed on your clipboard as text.",
       "Paste it with Ctrl+V on Windows, Cmd+V on Mac, or a long-press and Paste on a phone.",
     ],
     definition:
       "Text symbols are characters from the Unicode standard that are not letters or numbers: hearts, stars, arrows, math signs, and marks like © and ™. Unlike emoji they are plain text, so they take the color and size of the font around them and work in usernames, bios, and documents.",
     learnMore:
-      "Most symbols cannot be found on a standard keyboard, which is why symbols copy and paste is the fastest way to use them. The groups on this page cover what people look for most: decorative hearts and stars for bios, arrows and checkmarks for lists, and © ® ™ ° for documents.\n\nThe difference from emoji matters. A symbol such as ♡ is text that looks the same everywhere, while ❤️ is a picture that changes by platform. If an app rejects emoji in a username or display name, a symbol usually works.\n\nFor symbols that go with faces, see the [kaomoji library](/kaomoji-copy-paste/), which uses many of the same characters. For decorative lines, bows, and sparkles use [cute symbols](/cute-symbols/), and for full lines of dividers see [border kaomoji](/border-kaomoji/). If you want emoji instead of text, go to [emoji copy and paste](/emoji-copy-paste/).",
+      "Most symbols cannot be found on a standard keyboard, which is why symbols copy and paste is the fastest way to use them. This page focuses on practical symbols: arrows and checkmarks for lists, math signs, © ® ™ § ¶ for documents, currency and fractions for prices, and proper dashes and quotation marks for writing. Only a few plain hearts, stars, and music notes stay here.\n\nThe difference from emoji matters. A symbol such as ♡ is text that looks the same everywhere, while ❤️ is a picture that changes by platform. If an app rejects emoji in a username or display name, a symbol usually works.\n\nFor symbols that go with faces, see the [kaomoji library](/kaomoji-copy-paste/), which uses many of the same characters. For aesthetic bio symbols, including decorative hearts, sparkles, flowers, bows, and dividers, use [cute symbols](/cute-symbols/), and for full lines of dividers see [border kaomoji](/border-kaomoji/). If you want emoji instead of text, go to [emoji copy and paste](/emoji-copy-paste/).\n\n## Arrow symbols for lists and directions\n\nThe most copied marks here are the up arrow symbol (↑), down arrow symbol (↓), right arrow (→), and double arrow symbol (⇒ or ⇔). Use them in release notes, step-by-step lists, and clean plain-text headings where emoji arrows feel too loud.\n\n## How to type the copyright symbol on Mac and Windows\n\nIf you use © often, you can type the copyright symbol on a keyboard without copying. On Mac, press Option + G for © (and Option + R for ®). On Windows, hold Alt and type 0169 on the numeric keypad for ©, or copy it in one tap above when you are on a laptop or phone.\n\n## Checkmark symbol in Excel and Word\n\nTo add an Excel checkmark symbol, paste ✓ or ✔ directly into a cell, or use the Wingdings font with =CHAR(252) if your sheet uses formula flags. For a checkmark symbol in Word, paste ✓ above, or type 2713 and press Alt + X on Windows to turn the code into ✓.",
     faqs: [
       faq(
         "How do I copy and paste symbols?",

@@ -11,7 +11,8 @@ function SearchKaomojiGrid__impl({
   items: Array<GridItem>;
   empty?: string;
 }) {
-  return <KaomojiGridCore items={items} empty={empty} />;
+  // Scoped ids: search results render beside the page grids, which reuse the same face ids.
+  return <KaomojiGridCore items={items} empty={empty} idPrefix="search" />;
 }
 
 export { SearchKaomojiGrid__impl };

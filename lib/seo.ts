@@ -25,7 +25,7 @@ export function pageMetadata(
     pageNumber > 1 ? `${page.path}/page/${pageNumber}` : page.path;
   const canonical = canonicalPath(pathForCanonical);
 
-  // Page 2+ is noindex,follow and robots.txt Disallow /*/page/.
+  // Page 2+ is noindex,follow. robots.txt must not block /*/page/, so crawlers can read it.
   // Do not emit rel=prev/next: Google does not use those hints, and they
   // would point crawlers at URLs we intentionally keep out of the index.
   const robots =
@@ -58,7 +58,7 @@ export function pageMetadata(
           url: absoluteUrl("/og.png"),
           width: 1200,
           height: 630,
-          alt: `${siteConfig.siteName} — kaomoji library by mood`,
+          alt: `${siteConfig.siteName}: kaomoji library by mood`,
         },
       ],
     },
@@ -122,15 +122,98 @@ export function breadcrumbJsonLd(
   };
 }
 
+/** Stable entity ids shared across pages (Organization on the homepage, Person on /about/). */
+export const ORGANIZATION_ID = absoluteUrl("/") + "#organization";
+export const AUTHOR_ID = absoluteUrl("/about/") + "#author";
+
+/**
+ * Organization for the homepage. Logo is the 180x180 apple-touch icon (logo.svg is a 40x40 icon).
+ * email matches the address shown on /contact/.
+ */
+export function organizationJsonLd() {
+  return {
+    "@type": "Organization",
+    "@id": ORGANIZATION_ID,
+    name: siteConfig.siteName,
+    url: absoluteUrl("/"),
+    logo: {
+      "@type": "ImageObject",
+      url: absoluteUrl("/apple-touch-icon.png"),
+      width: 180,
+      height: 180,
+    },
+    email: "hello@pastekaomoji.com",
+  };
+}
+
+/** Person named on /about/ ("Who runs Paste Kaomoji": Muhammad Shahid). */
+export function authorPersonJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": AUTHOR_ID,
+    name: "Muhammad Shahid",
+    url: absoluteUrl("/about/"),
+    worksFor: { "@id": ORGANIZATION_ID },
+  };
+}
+
+/** Author reference for BlogPosting and Article, matching the Person on /about/. */
+export function authorRef() {
+  return {
+    "@type": "Person",
+    "@id": AUTHOR_ID,
+    name: "Muhammad Shahid",
+    url: absoluteUrl("/about/"),
+  };
+}
+
+/** Publisher reference with name and logo kept inline so single-page validators see them. */
+export function publisherRef() {
+  return {
+    "@type": "Organization",
+    "@id": ORGANIZATION_ID,
+    name: siteConfig.siteName,
+    url: absoluteUrl("/"),
+    logo: { "@type": "ImageObject", url: absoluteUrl("/apple-touch-icon.png") },
+  };
+}
+
+/** WebApplication markup for the /kaomoji-generator/ builder. */
+export function generatorAppJsonLd(page: SitePage) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": absoluteUrl(page.path) + "#app",
+    name: "Kaomoji Generator",
+    url: absoluteUrl(page.path),
+    description: page.description,
+    applicationCategory: "UtilitiesApplication",
+    operatingSystem: "Any",
+    browserRequirements: "Requires JavaScript",
+    isAccessibleForFree: true,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    publisher: { "@id": ORGANIZATION_ID },
+  };
+}
+
+/** Homepage only: WebSite plus the Organization it is published by, in one @graph. */
 export function websiteJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "WebSite",
+    "@graph": [
+      organizationJsonLd(),
+      {
+        "@type": "WebSite",
+        "@id": absoluteUrl("/") + "#website",
     name: siteConfig.siteName,
     alternateName: ["Paste Kaomoji library", "pastekaomoji.com"],
     url: absoluteUrl("/"),
     description: siteConfig.description,
-    inLanguage: siteConfig.locale.replace("_", "-"),
+        inLanguage: siteConfig.locale.replace("_", "-"),
+        publisher: { "@id": ORGANIZATION_ID },
+      },
+    ],
   };
 }
 

@@ -1,5 +1,5 @@
 /**
- * Light orange idle + strong primary when selected
+ * White/card idle + strong primary blue when selected
  * (uses --active / --hover / --primary from the site color theory).
  */
 export function moodChipClass(active: boolean): string {
@@ -8,7 +8,7 @@ export function moodChipClass(active: boolean): string {
     : "mood-chip mood-chip--idle";
 }
 
-/** Per-mood pastel palette: warm/cool/love/nature/mystery */
+/** Per-mood pastel tile tints: warm/rose/love/blue/red/green/amber/purple/teal */
 const MOOD_TILE_VARIANTS: Record<string, string> = {
   // Happiness / energy / action
   "/happy-kaomoji": "mood-tile--warm",

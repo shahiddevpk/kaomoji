@@ -10,12 +10,13 @@
   PasteKaomoji — "Ink & Blue" theme (2026-10 redesign, rev 2)
 
   Color theory: 60/30/10. Cool neutral canvas (--canvas) and white cards
-  (--card) carry ~90% of the page; blue (--primary, white label AA) is
+  (--card) carry ~90% of the page; blue (--primary, AA label) is
   reserved for actions, active state and links, so it always means "tap".
   Sky (--highlight, blue's complement) is the single rare highlight:
-  seasonal banner and saved stars. Mood hues never fill surfaces; they tint
-  the face glyph on each mood tile (.mood-tile--*), darkened toward ink so
-  they pass AA. Dark tokens switch on prefers-color-scheme.
+  seasonal banner and saved stars. Each mood tile (.mood-tile--*) carries a
+  soft pastel tint of its mood hue, and its face glyph uses the link color.
+  Tile label and count text pass AA in both light and dark mode. Dark tokens
+  switch on prefers-color-scheme.
 
   Typography roles (classes): .type-h1 .type-h2 .type-h3 .type-body
   .type-button .type-label .type-meta .type-tag .kaomoji-face
@@ -23,14 +24,13 @@
 
 :root {
   /* Ink & Blue — 60/30/10: cool neutral canvas, white cards, blue only
-     for actions and active state; amber (blue's complement) for the rare
-     highlight; mood hues live in the faces, not the surfaces. */
+     for actions and active state; sky (a lighter blue) for the rare
+     highlight; mood tiles carry a soft pastel tint of their mood hue. */
   --primary: #1D4ED8;
   --primary-hover: #1E40AF;
   --secondary: #F1F5F9;
   --accent: #1D4ED8;
   --accent-foreground: #FFFFFF;
-  --pink: #0EA5E9;
   --highlight: #0284C7;
   --background: #FFFFFF;
   --bg: #FFFFFF;
@@ -137,7 +137,6 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --secondary: #1A2030;
-    --pink: #7DD3FC;
     --highlight: #38BDF8;
     --background: #151922;
     --bg: #151922;
@@ -294,7 +293,7 @@ textarea::placeholder {
 /* Shared card chrome in CSS (not 96x repeated Tailwind) to cut HTML + style work. */
 /* ------------------------------------------------------------------
  * Kaomoji list / face grid — friendly cards
- * Face is primary; Copy is quiet until hover/Copied (DigiSkills orange).
+ * Face is primary; Copy is quiet until hover (solid blue) / Copied (green).
  * ------------------------------------------------------------------ */
 .kaomoji-grid {
   display: grid;
@@ -392,7 +391,7 @@ textarea::placeholder {
 
 /*
  * Copy control — quiet secondary by default (face first),
- * solid DigiSkills orange on hover; strong Copied flash unchanged.
+ * solid blue on hover; Copied switches to the green success fill.
  * Outline via inset shadow so border-width never changes (CLS-safe).
  */
 .kaomoji-copy {
@@ -450,18 +449,17 @@ textarea::placeholder {
 
 
 /*
- * Copied feedback — unmistakable DigiSkills orange on mobile (not green).
- * Deeper orange fill + white text/check + outer white ring via box-shadow
- * (no border-width change). Press scale uses transform only (no CLS).
+ * Copied feedback: green success fill + contrasting text/check + outer ring
+ * via box-shadow (no border-width change), clearly distinct from blue hover.
  */
 .kaomoji-copy[data-copied="copied"] {
-  background: var(--primary-hover);
-  color: #ffffff;
+  background: var(--success);
+  color: var(--success-foreground);
   font-weight: 600;
   box-shadow:
     0 0 0 2px var(--card),
-    0 0 0 4px var(--primary-hover),
-    0 6px 16px color-mix(in srgb, var(--primary-hover) 40%, transparent);
+    0 0 0 4px var(--success),
+    0 6px 16px color-mix(in srgb, var(--success) 40%, transparent);
   transform: scale(0.97);
   filter: saturate(1.05);
 }
@@ -470,8 +468,8 @@ textarea::placeholder {
   font-weight: 700;
 }
 .kaomoji-copy[data-copied="copied"]:hover {
-  background: var(--primary-hover);
-  color: #ffffff;
+  background: var(--success);
+  color: var(--success-foreground);
 }
 .kaomoji-copy[data-copied="error"],
 button[data-copy-id][data-copied="error"] {
@@ -485,18 +483,18 @@ button[data-copy-id][data-copied="error"] {
 
 /* Generator / UI Button copy controls (plain label, no face child) */
 button[data-copy-id][data-copied="copied"]:not(.kaomoji-copy):not(:has(.kaomoji-face)) {
-  background: var(--primary-hover) !important;
-  color: #ffffff !important;
+  background: var(--success) !important;
+  color: var(--success-foreground) !important;
   font-weight: 600;
   box-shadow:
     0 0 0 2px var(--card),
-    0 0 0 4px var(--primary-hover),
-    0 6px 16px color-mix(in srgb, var(--primary-hover) 40%, transparent);
+    0 0 0 4px var(--success),
+    0 6px 16px color-mix(in srgb, var(--success) 40%, transparent);
   transform: scale(0.97);
 }
 
 /*
- * Recent chips: light orange idle (--active) → strong primary on Copied.
+ * Recent chips: white/card idle -> green success fill on Copied.
  * Same color theory as nav chips / intent tiles.
  */
 .kaomoji-recent-chip {
@@ -527,18 +525,18 @@ button[data-copy-id][data-copied="copied"]:not(.kaomoji-copy):not(:has(.kaomoji-
 }
 button[data-copy-id][data-copied="copied"]:has(.kaomoji-face),
 .kaomoji-recent-chip[data-copied="copied"] {
-  border-color: var(--primary);
-  background: var(--primary);
-  color: var(--accent-foreground);
+  border-color: var(--success);
+  background: var(--success);
+  color: var(--success-foreground);
   box-shadow:
     0 0 0 2px var(--card),
-    0 0 0 4px var(--primary),
-    0 6px 14px color-mix(in srgb, var(--primary) 40%, transparent);
+    0 0 0 4px var(--success),
+    0 6px 14px color-mix(in srgb, var(--success) 40%, transparent);
   transform: scale(0.97);
 }
 button[data-copy-id][data-copied="copied"]:has(.kaomoji-face) .kaomoji-face,
 .kaomoji-recent-chip[data-copied="copied"] .kaomoji-face {
-  color: #ffffff;
+  color: var(--success-foreground);
   background: transparent;
 }
 
@@ -593,8 +591,8 @@ button[data-copy-id][data-copied="copied"]:has(.kaomoji-face) .kaomoji-face,
   }
 }
 
-/* Chip / tile / arrow — same orange theory as buttons
-   idle = light orange (--active / --hover), selected = strong (--primary) */
+/* Chip / tile / arrow - same blue theory as buttons
+   idle = white card with hover tint (--hover), selected = strong (--primary) */
 .mood-chip--idle {
   border-color: var(--border);
   background: var(--card);
@@ -627,8 +625,8 @@ button[data-copy-id][data-copied="copied"]:has(.kaomoji-face) .kaomoji-face,
    so tiles stay AA in light and dark mode. */
 .mood-tile {
   --tile-hue: var(--primary);
-  background: var(--card);
-  border-color: var(--border);
+  background: color-mix(in srgb, var(--tile-hue) 8%, var(--card));
+  border-color: color-mix(in srgb, var(--tile-hue) 28%, var(--border));
   transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
 }
 .mood-tile .tile-face {
@@ -636,20 +634,20 @@ button[data-copy-id][data-copied="copied"]:has(.kaomoji-face) .kaomoji-face,
   color: color-mix(in srgb, var(--tile-hue) 72%, var(--foreground));
 }
 .mood-tile:hover {
-  background: color-mix(in srgb, var(--tile-hue) 7%, var(--card));
+  background: color-mix(in srgb, var(--tile-hue) 14%, var(--card));
   border-color: color-mix(in srgb, var(--tile-hue) 55%, var(--border));
   box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
-.mood-tile--warm { --tile-hue: var(--primary); }
-.mood-tile--rose { --tile-hue: var(--primary); }
-.mood-tile--love { --tile-hue: var(--primary); }
-.mood-tile--blue { --tile-hue: var(--primary); }
-.mood-tile--red { --tile-hue: var(--primary); }
-.mood-tile--green { --tile-hue: var(--primary); }
-.mood-tile--amber { --tile-hue: var(--primary); }
-.mood-tile--purple { --tile-hue: var(--primary); }
-.mood-tile--teal { --tile-hue: var(--primary); }
+.mood-tile--warm { --tile-hue: #F59E0B; }
+.mood-tile--rose { --tile-hue: #FB7185; }
+.mood-tile--love { --tile-hue: #EC4899; }
+.mood-tile--blue { --tile-hue: #3B82F6; }
+.mood-tile--red { --tile-hue: #EF4444; }
+.mood-tile--green { --tile-hue: #22C55E; }
+.mood-tile--amber { --tile-hue: #EAB308; }
+.mood-tile--purple { --tile-hue: #8B5CF6; }
+.mood-tile--teal { --tile-hue: #14B8A6; }
 
 .nav-scroll-arrow {
   border-color: var(--border);
@@ -1145,11 +1143,11 @@ button[data-copy-id][data-copied="copied"]:has(.kaomoji-face) .kaomoji-face,
 @media (hover: none) { .kaomoji-fav { opacity: 0.8; } }
 .kaomoji-grid--compact .kaomoji-fav { width: 2rem; height: 2rem; top: 0; right: 0; font-size: 0.8125rem; }
 
-.fav-item { position: relative; display: inline-flex; align-items: center; gap: 0.25rem; }
+.fav-item { position: relative; display: inline-flex; align-items: center; gap: 0.5rem; }
 .fav-remove {
   display: inline-flex;
-  width: 2rem;
-  height: 2rem;
+  width: 2.75rem;
+  height: 2.75rem;
   flex: none;
   align-items: center;
   justify-content: center;
@@ -1191,9 +1189,8 @@ button[data-copy-id][data-copied="copied"]:has(.kaomoji-face) .kaomoji-face,
 }
 
 /* ===== Contrast & design pass (Chrome audit) ===== */
-:root { --control-border: #94A3B8; }
+:root { --control-border: #7C8BA1; }
 @media (prefers-color-scheme: dark) { :root { --control-border: #5B6578; } }
-.dark { --control-border: #5B6578; }
 .type-tag, .kaomoji-caption, .tile-count, .emoticon-table th { font-size: 0.8125rem; }
 .tile-count { font-weight: 500; }
 .tile-group-heading, .hero-kicker { font-size: 0.875rem; }
@@ -1266,4 +1263,50 @@ button.border-border, a.border-border { border-color: var(--control-border); }
 /* Footer link: same rules as the former utility string, one short class in HTML (83 links/page). */
 @utility footer-link {
   @apply inline-flex min-h-11 items-center text-sm text-muted transition-colors hover:text-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring;
+}
+
+/* ===== Option A polish (2026-12-23): control borders, dark buttons, green Copied, pastel mood tiles ===== */
+/* Success tokens double as the Copied state; dark values keep AA on the dark card. */
+:root {
+  --success: #166534;
+  --success-foreground: #FFFFFF;
+  --on-primary: #FFFFFF;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Light blue fills with dark ink labels: label >= 4.5:1 and fill >= 3:1 vs the dark card. */
+    --primary: #60A5FA;
+    --primary-hover: #93C5FD;
+    --accent: #60A5FA;
+    --on-primary: #0E1218;
+    --success: #22C55E;
+    --success-foreground: #052E16;
+  }
+  /* Lighter pastels so each mood tint reads on the dark card. */
+  .mood-tile--warm { --tile-hue: #FBBF24; }
+  .mood-tile--rose { --tile-hue: #FDA4AF; }
+  .mood-tile--love { --tile-hue: #F9A8D4; }
+  .mood-tile--blue { --tile-hue: #93C5FD; }
+  .mood-tile--red { --tile-hue: #FCA5A5; }
+  .mood-tile--green { --tile-hue: #86EFAC; }
+  .mood-tile--amber { --tile-hue: #FDE047; }
+  .mood-tile--purple { --tile-hue: #C4B5FD; }
+  .mood-tile--teal { --tile-hue: #5EEAD4; }
+  .mood-tile {
+    background: color-mix(in srgb, var(--tile-hue) 12%, var(--card));
+    border-color: color-mix(in srgb, var(--tile-hue) 32%, var(--border));
+  }
+  .mood-tile:hover { background: color-mix(in srgb, var(--tile-hue) 18%, var(--card)); }
+  /* Dark ink on light-blue primary fills (buttons, active chips, CTA, skip link). */
+  .bg-primary, .bg-accent, .mood-chip--active, .seasonal-banner-cta,
+  .kaomoji-copy:hover:not([data-copied="copied"]) { color: var(--on-primary); }
+  .seasonal-banner:hover .seasonal-banner-cta { background: var(--primary-hover); color: var(--on-primary); }
+}
+/* Search field outline uses the visible control border (light + dark). */
+input[type="search"] { border-color: var(--control-border); }
+input[type="search"]:focus-visible { border-color: var(--primary); }
+@supports not (background: color-mix(in srgb, #000 50%, #fff)) {
+  @media (prefers-color-scheme: dark) {
+    .kaomoji-copy { background: var(--card); color: var(--link); }
+  }
 }

@@ -45,7 +45,7 @@ const TOOLS = [
     path: "/kaomoji-generator",
     glyph: "( ´ ▽ ` )",
     title: "Kaomoji generator",
-    blurb: "Build your own face — eyes, mouth, arms.",
+    blurb: "Build your own face: eyes, mouth, arms.",
   },
   {
     path: "/emoticons",
@@ -100,7 +100,7 @@ function HomeFacesAndSeo() {
           Kaomoji meanings: how famous faces are built
         </h2>
         <p className="mt-2 max-w-2xl type-meta leading-6">
-          Every kaomoji is assembled from characters that play a part — eyes,
+          Every kaomoji is assembled from characters that play a part: eyes,
           mouth, arms, cheeks. Learn the pieces once and any new face reads at a
           glance.
         </p>
@@ -128,7 +128,7 @@ function HomeFacesAndSeo() {
           <li className="tool-card">
             <p className="type-label">2. Copy</p>
             <p className="type-meta leading-6">
-              Tap Copy once — the button flashes Copied when it works.
+              Tap Copy once, and the button flashes Copied when it works.
             </p>
           </li>
           <li className="tool-card">

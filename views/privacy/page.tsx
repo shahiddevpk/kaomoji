@@ -23,14 +23,14 @@ export default function PrivacyPage() {
       {ads ? (
         <p>
           Paste Kaomoji does not ask you to create an account. All pages can be browsed
-          without signing in. Search requests are processed on the server. The site
+          without signing in. Search runs in your browser, which loads static catalog files from this site and matches your query locally, so no search server processes what you type. The site
           does not embed analytics. It shows ads served by Google AdSense, which uses cookies
           and similar identifiers as described in the advertising section below.
         </p>
       ) : (
         <p>
           Paste Kaomoji does not ask you to create an account. All pages can be browsed
-          without signing in. Search requests are processed on the server. The site does
+          without signing in. Search runs in your browser, which loads static catalog files from this site and matches your query locally, so no search server processes what you type. The site does
           not embed analytics or advertising, does not use a cookie banner for tracking, and does
           not set marketing cookies.
         </p>

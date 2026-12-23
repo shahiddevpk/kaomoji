@@ -34,7 +34,7 @@ export type BlogPost = {
 export const BLOG_INDEX = {
   path: "/blog",
   heading: "Kaomoji Blog",
-  titleSegment: "Kaomoji Blog: Holiday Messages & Seasonal Ideas",
+  titleSegment: "Kaomoji Blog: Holiday Messages & Ideas",
   description:
     "Ready-to-send holiday messages and captions with kaomoji for Halloween, Diwali, Thanksgiving, Christmas, New Year, and Valentine's Day.",
   intro:
@@ -54,7 +54,7 @@ export const posts: BlogPost[] = [
     face: "👻(◕ᴗ◕)🎃",
     event: "Halloween · Oct 31",
     published: "2026-10-21",
-    updated: "2026-10-25",
+    updated: "2026-12-23",
     related: ["/halloween-kaomoji", "/scared-kaomoji", "/devil-kaomoji", "/food-kaomoji"],
     sections: [
       {
@@ -183,6 +183,98 @@ export const posts: BlogPost[] = [
           {
             type: "p",
             text: "Want more spooky faces? The [Halloween kaomoji](/halloween-kaomoji/) page has 370+ greetings, ghosts, pumpkins, bats, zombies, and witches, and the [devil kaomoji](/devil-kaomoji/) page has mischievous faces for tricks. Posting a costume photo instead of texting? Try these [Halloween captions](/blog/halloween-captions-and-social-posts-with-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "trick-or-treat",
+        heading: "Trick-or-treat plans and neighborhood notes",
+        blocks: [
+          {
+            type: "p",
+            text: "Trick-or-treat plans often happen in parent group chats. Include the meeting spot, the time, and who is walking with the kids. A friendly pumpkin or ghost keeps the message light.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Meet up", text: "Trick-or-treat meetup at the corner at 6! Flashlights and candy bags ready 🎃(◕‿◕)" },
+              { label: "Offer to help", text: "We're walking our street tonight. Your little monsters can join us! 👻ヽ(・∀・)ﾉ" },
+              { label: "Candy bowl", text: "Our porch light is on and the candy bowl is full. Stop by! 🍬(＾▽＾)🎃" },
+              { label: "Weather plan", text: "Rain tonight, so costumes go over raincoats. Still on for 6? (｡•́︿•̀｡)☔" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "halloween-replies",
+        heading: "Replying to Halloween wishes",
+        blocks: [
+          {
+            type: "p",
+            text: "A reply can be short, but it should feel friendly. Match the spooky level of the message you received.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Friendly reply", text: "Happy Halloween to you too! Hope you get the good candy 🎃(◕‿◕✿)" },
+              { label: "Spooky reply", text: "Boo right back at you! 👻 Save me some chocolate (｀・ω・´)" },
+              { label: "Costume reply", text: "Thanks! Your costume was amazing too (☆▽☆)🦇" },
+              { label: "Party thanks", text: "Thank you for having us! The haunted house setup was incredible ＼(＾▽＾)／👻" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "halloween-symbols",
+        heading: "Pumpkin, ghost, and bat symbols",
+        blocks: [
+          {
+            type: "p",
+            text: "Halloween messages usually pair a face with one or two seasonal symbols:",
+          },
+          {
+            type: "list",
+            items: [
+              "🎃 is the jack-o'-lantern, the most recognized Halloween symbol.",
+              "👻 is a friendly ghost, good for cute or spooky messages.",
+              "🦇 is a bat, which adds a darker, night-time feel.",
+              "🍬 and 🍭 stand for candy and treats.",
+              "🕸️ is a spider web, best for spooky decorations.",
+            ],
+          },
+          {
+            type: "p",
+            text: "These are emoji, so their art changes by platform. The kaomoji face beside them stays the same because it is text. If an older device shows a box for an emoji, the face still carries the mood. The guide on [kaomoji fonts and display](/guides/kaomoji-font-and-display/) explains these differences.",
+          },
+        ],
+      },
+      {
+        id: "halloween-captions-notes",
+        heading: "Group chats, captions, and timing",
+        blocks: [
+          {
+            type: "p",
+            text: "Halloween messages land best when they arrive at the right moment. Send party invites early, costume compliments during the night, and thank-you notes the next day.",
+          },
+          {
+            type: "list",
+            items: [
+              "Group chats: keep the message short so it does not bury other plans.",
+              "Costume photos: put the compliment in the first line, then add a spooky face.",
+              "Scary jokes: only send them to people who enjoy horror.",
+              "Late wishes: a simple Happy Halloween on November 1 still feels kind.",
+            ],
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Late wish", text: "A little late, but Happy Halloween! Hope it was a fun one 🎃(｡•̀ᴗ-)✧" },
+              { label: "Group photo", text: "Best Halloween crew ever! Look at those costumes ＼(＾▽＾)／🦇🎃" },
+            ],
+          },
+          {
+            type: "p",
+            text: "For treats and snacks in your captions, see [food kaomoji](/food-kaomoji/). Mischievous trick faces are on [devil kaomoji](/devil-kaomoji/).",
           },
         ],
       },
@@ -332,7 +424,7 @@ export const posts: BlogPost[] = [
               { label: "Status", text: "👻 boo 👻 (◕ᴗ◕)" },
               { label: "Bio", text: "Professional candy inspector 🍬(•‿•)" },
               { label: "Bio", text: "Here for tricks, staying for treats 🎃(っ´▽`)っ" },
-              { label: "Discord", text: "🦇 AFK — haunting the snack table" },
+              { label: "Discord", text: "🦇 AFK: haunting the snack table" },
               { label: "Name tag", text: "(ง •̀_•́)ง pumpkin warrior" },
             ],
           },
@@ -424,7 +516,7 @@ export const posts: BlogPost[] = [
     title: "Diwali Wishes & Messages with Kaomoji: Warm, Funny & Family Texts",
     titleSegment: "Diwali Wishes and Messages with Kaomoji",
     description:
-      "Happy Diwali wishes with kaomoji for family, friends, and coworkers, plus Hindi wishes, WhatsApp status lines, Instagram captions, and Dhanteras to Bhai Dooj texts.",
+      "Happy Diwali wishes with kaomoji for family, friends, and coworkers, plus Hindi wishes, WhatsApp status lines, and Dhanteras to Bhai Dooj texts.",
     intro:
       "Diwali is five days of cleaning, shopping, lamps, sweets, and a phone that does not stop buzzing. These wishes are grouped by moment, from the Dhanteras shopping trip to the Bhai Dooj message for your sibling, so you can find the right tone quickly. Every line copies in one tap and pastes cleanly into WhatsApp, Instagram, or a work chat.",
     face: "🪔(◕‿◕)✨",
@@ -1136,15 +1228,15 @@ export const posts: BlogPost[] = [
   {
     slug: "black-friday-and-cyber-monday-texts-with-kaomoji",
     title: "Black Friday & Cyber Monday Texts with Kaomoji: Shopping Captions and Messages",
-    titleSegment: "Black Friday & Cyber Monday Texts with Kaomoji",
+    titleSegment: "Black Friday & Cyber Monday Texts & Kaomoji",
     description:
-      "Funny and friendly Black Friday and Cyber Monday texts with kaomoji: shopping plans, deal alerts for friends, gift budgets, store announcements, and shopping-regret captions.",
+      "Funny and friendly Black Friday and Cyber Monday texts with kaomoji: shopping plans, deal alerts for friends, gift budgets, and shopping-regret captions.",
     intro:
       "Black Friday and Cyber Monday are half shopping, half group-chat commentary. These texts cover deal alerts, shopping plans, gift budgets, and the inevitable regret, and every one can be copied in a tap.",
     face: "🛍️(☆▽☆)💸",
     event: "Black Friday · Nov 27",
     published: "2026-11-04",
-    updated: "2026-11-04",
+    updated: "2026-12-23",
     related: ["/excited-kaomoji", "/shocked-kaomoji", "/running-kaomoji", "/thumbs-up-kaomoji"],
     sections: [
       {
@@ -1278,6 +1370,88 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "weekend-plans",
+        heading: "Small Business Saturday and weekend plans",
+        blocks: [
+          {
+            type: "p",
+            text: "The Saturday after Black Friday is Small Business Saturday. Many shoppers use it to support local stores. A friendly text can turn a deal hunt into a shared outing.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Local shops", text: "Small Business Saturday tomorrow! Want to check out the bookstore and the bakery downtown? (◕‿◕)🛍️" },
+              { label: "Support local", text: "Skipping the big chains this weekend and shopping small (๑•̀ㅂ•́)و✧" },
+              { label: "Sunday rest", text: "Shopping break Sunday: coffee, receipts, and comparing hauls ☕(´-ω-`)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "deal-checks",
+        heading: "Checking if a deal is really a deal",
+        blocks: [
+          {
+            type: "p",
+            text: "Not every sale price is a real discount. Before you forward a deal to friends, take a minute to check it:",
+          },
+          {
+            type: "list",
+            items: [
+              "Compare the sale price with the price from a few weeks ago.",
+              "Check shipping costs, because they can cancel out a small discount.",
+              "Read the return window, which is often shorter during holiday sales.",
+              "Look for the same item at another store before the sale ends.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a deal turns out to be weak, a calm face like (；一_一) says it without drama. For excited finds, [thumbs up kaomoji](/thumbs-up-kaomoji/) adds a quick approval.",
+          },
+        ],
+      },
+      {
+        id: "shopping-replies",
+        heading: "Replying to deal alerts and shopping invites",
+        blocks: [
+          {
+            type: "messages",
+            items: [
+              { label: "Thanks for the tip", text: "Thanks for the heads up! Just grabbed it before it sold out (≧▽≦)🛍️" },
+              { label: "Joining", text: "I'm in! Meet you at the mall entrance at 7 (๑•̀ㅂ•́)و✧" },
+              { label: "Passing", text: "I'll sit this one out, but send me photos of your finds (¬‿¬)" },
+              { label: "Budget reply", text: "Tempting, but I'm sticking to my list this year (｀・ω・´)ゞ" },
+            ],
+          },
+          {
+            type: "p",
+            text: "For rushing, running, or last-minute dashes to a store, [running kaomoji](/running-kaomoji/) has faces with speed lines.",
+          },
+        ],
+      },
+      {
+        id: "gift-messages",
+        heading: "Gift messages after the sale",
+        blocks: [
+          {
+            type: "p",
+            text: "Once the packages arrive, the conversation turns to gifts. A short message can hint at a present without giving it away.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Hint", text: "Something for you is on its way. No peeking when the box arrives (¬‿¬)🎁" },
+              { label: "Gift found", text: "Found the perfect gift for you in the sale. You'll see it on the 25th (｡•̀ᴗ-)✧" },
+              { label: "Thank you", text: "Thank you for helping me pick gifts this weekend! You're the best shopping partner (◕‿◕)🛍️" },
+            ],
+          },
+          {
+            type: "p",
+            text: "If a surprise delivery goes wrong, keep the tone light. A small sorry face is kinder than a long complaint. For surprised reactions to a gift, see [shocked kaomoji](/shocked-kaomoji/).",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -1311,7 +1485,7 @@ export const posts: BlogPost[] = [
     face: "🕎(◕ᴗ◕✿)✨",
     event: "Hanukkah · Dec 4–12",
     published: "2026-11-04",
-    updated: "2026-11-04",
+    updated: "2026-12-23",
     related: ["/sparkle-kaomoji", "/happy-kaomoji", "/thank-you-kaomoji", "/food-kaomoji"],
     sections: [
       {
@@ -1431,6 +1605,85 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "invites",
+        heading: "Hanukkah party and dinner invites",
+        blocks: [
+          {
+            type: "p",
+            text: "A Hanukkah gathering works best when guests know the night, the time, and what to bring. Send the invite a week ahead, and mention sundown if you plan to light candles together.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Latke night", text: "Latke night at ours on the second night! Come hungry, bring applesauce or sour cream 🕎(๑´ڡ`๑)" },
+              { label: "Dreidel party", text: "Dreidel tournament Friday after candle lighting. Chocolate gelt prizes for everyone ✧(◕‿◕)✧" },
+              { label: "Potluck", text: "Hanukkah potluck on night five. Sign up for a dish in the group chat (◕‿◕✿)🕎" },
+              { label: "Bringing a dish", text: "I'll bring sufganiyot! Save me a spot at the table (っ˘ڡ˘ς)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "replies",
+        heading: "Replying to Hanukkah wishes",
+        blocks: [
+          {
+            type: "p",
+            text: "A reply can be short. Thank the sender, return the wish, and add one detail if you know them well.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Warm reply", text: "Happy Hanukkah to you too! Wishing you a bright and peaceful week 🕎(◍•ᴗ•◍)" },
+              { label: "Short reply", text: "Chag Sameach! Thanks for thinking of me ✨(^▽^)✨" },
+              { label: "Gift reply", text: "Thank you so much! The candles are beautiful. Happy Hanukkah m(_ _)m🕎" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "symbols",
+        heading: "Menorah, gelt, and sparkle symbols",
+        blocks: [
+          {
+            type: "p",
+            text: "A few symbols appear often in Hanukkah messages. Each one adds a different touch:",
+          },
+          {
+            type: "list",
+            items: [
+              "🕎 is the menorah emoji. It is the clearest sign that a message is about Hanukkah.",
+              "✨ and ✧ add candlelight shine without changing the face.",
+              "🪙 can stand for gelt, the chocolate coins given to kids.",
+              "🎁 suits gift nights and thank-you notes.",
+            ],
+          },
+          {
+            type: "p",
+            text: "The menorah is an emoji, so its drawing changes between iPhone and Android. The kaomoji beside it is text and stays the same. If the emoji shows as a box on an older phone, the face still carries the warmth. The guide on [kaomoji fonts and display](/guides/kaomoji-font-and-display/) explains why some symbols fail.",
+          },
+        ],
+      },
+      {
+        id: "tone",
+        heading: "Choosing the right tone",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Family: warm and personal. Mention a shared tradition, like latkes or the first candle.",
+              "Friends: playful faces work well, especially for dreidel jokes and food debates.",
+              "Coworkers: keep it simple, and use 'happy holidays' for mixed groups.",
+              "Elders: respectful and grateful. A small bow like m(_ _)m fits well.",
+            ],
+          },
+          {
+            type: "p",
+            text: "One face per message is enough. For grateful notes, see [thank you kaomoji](/thank-you-kaomoji/), and for cheerful greetings browse [happy kaomoji](/happy-kaomoji/).",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -1464,7 +1717,7 @@ export const posts: BlogPost[] = [
     face: "🎄(◕ᴗ◕✿)🎅",
     event: "Christmas · Dec 25",
     published: "2026-10-21",
-    updated: "2026-10-22",
+    updated: "2026-12-23",
     related: ["/christmas-kaomoji", "/winter-kaomoji", "/emoji-combos", "/happy-kaomoji"],
     sections: [
       {
@@ -1627,6 +1880,85 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "replies",
+        heading: "Replying to Christmas wishes",
+        blocks: [
+          {
+            type: "p",
+            text: "When someone sends a Christmas message, a short reply is enough. Match their tone, and add a small plan if you want to meet up.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Warm reply", text: "Merry Christmas to you too! Wishing you a cozy and happy day 🎄(◕‿◕✿)" },
+              { label: "Funny reply", text: "Thanks! Santa says you're on the nice list too (｡•̀ᴗ-)✧" },
+              { label: "Catch-up reply", text: "Merry Christmas! Let's meet for coffee before the new year ☕(◕‿◕)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "symbols",
+        heading: "Christmas symbols that pair well with kaomoji",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "🎄 is the Christmas tree, the most common festive symbol.",
+              "🎅 is Santa, playful and good for kids.",
+              "⛄ is a snowman, cozy and wintry.",
+              "🎁 is a gift, useful for Secret Santa notes.",
+              "❄ is a text snowflake that keeps your font color.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Use one or two symbols per message. For snowy and cozy faces, see [winter kaomoji](/winter-kaomoji/), and for cheerful greetings browse [happy kaomoji](/happy-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "travel",
+        heading: "Christmas travel and hosting messages",
+        blocks: [
+          {
+            type: "p",
+            text: "Many Christmas plans involve travel or hosting. Share arrival times early, and tell guests what to bring so nobody arrives empty-handed or overloaded.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Arrival", text: "Train gets in at 4 p.m. on the 24th. Can someone pick me up? 🎄(・ω・)ノ" },
+              { label: "Hosting", text: "Dinner at ours on the 25th, 6 p.m. Bring dessert if you can! (◕‿◕)🎄" },
+              { label: "Delayed", text: "Flight delayed by two hours. Start the cookies without me (；・∀・)" },
+              { label: "Safe arrival", text: "Made it home safe! Merry Christmas, everyone ⛄(＾▽＾)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "thank-you",
+        heading: "Thank-you notes after Christmas",
+        blocks: [
+          {
+            type: "p",
+            text: "A thank-you note a day or two later is a nice follow-up. Mention the gift or the meal, so the note feels personal.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Gift", text: "Thank you for the scarf! It's already my favorite winter thing 🧣(◕ᴗ◕✿)" },
+              { label: "Host", text: "Thank you for hosting Christmas dinner. Everything was delicious m(_ _)m🎄" },
+              { label: "Visit", text: "Thanks for coming all this way to see us. The house felt so full and happy (っ´▽`)っ" },
+            ],
+          },
+          {
+            type: "p",
+            text: "For more grateful faces, browse [thank you kaomoji](/thank-you-kaomoji/).",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -1656,7 +1988,7 @@ export const posts: BlogPost[] = [
     face: "🎆＼(＾▽＾)／🎆",
     event: "New Year · Dec 31 – Jan 1",
     published: "2026-10-21",
-    updated: "2026-10-21",
+    updated: "2026-12-23",
     related: ["/new-year-kaomoji", "/excited-kaomoji", "/dance-kaomoji", "/sparkle-kaomoji"],
     sections: [
       {
@@ -1755,6 +2087,95 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "nye-plans",
+        heading: "Party plans and countdown invites",
+        blocks: [
+          {
+            type: "p",
+            text: "Most New Year's Eve plans get settled in the last week of December. Send the invite early, and include the place, the time, and whether guests should bring food. A bright face makes the invite feel like a celebration before anyone replies.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "House party", text: "New Year's Eve at ours! Doors open at 8, countdown on the big TV 🎆ヽ(・∀・)ﾉ" },
+              { label: "Potluck", text: "Bring a snack or a drink and we'll handle the rest. See you on the 31st! (◕‿◕)🍾" },
+              { label: "Quiet night", text: "Small New Year's Eve this year: pajamas, pizza, and the countdown. You in? (˘︶˘)✨" },
+              { label: "On my way", text: "Leaving now! Sparkly outfit on, ready for midnight ヾ(＾∇＾)🎆" },
+              { label: "Can't make it", text: "So sad I'll miss the party this year. Have the best night and save me a slice of cake (｡•́︿•̀｡)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "nye-replies",
+        heading: "Replying to New Year wishes",
+        blocks: [
+          {
+            type: "p",
+            text: "On January 1, your inbox fills with greetings. A reply does not need to be long. Thank the person, wish them something specific, and match their energy.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Warm reply", text: "Happy New Year to you too! Thank you for all your support this year (っ´▽`)っ🎇" },
+              { label: "Short reply", text: "Happy New Year! Wishing you a great one ✨(^▽^)✨" },
+              { label: "Funny reply", text: "Happy New Year! Let's make fewer mistakes than last year (￣▽￣*)ゞ" },
+              { label: "Late reply", text: "Sorry for the late reply, I only just saw this! Happy New Year 🎍(｡•̀ᴗ-)✧" },
+            ],
+          },
+          {
+            type: "p",
+            text: "If someone sent a long, heartfelt message, reply with more than one line. A short answer to a long wish can feel cold.",
+          },
+        ],
+      },
+      {
+        id: "nye-long-distance",
+        heading: "Midnight across time zones",
+        blocks: [
+          {
+            type: "p",
+            text: "Friends and family in other countries reach midnight at different times. New Zealand celebrates first, and the Americas come last. If you want your wish to arrive at their midnight, check the time difference before you send it.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Ahead of you", text: "It's already next year here! Saving you a sparkler for your midnight ⋆✴︎˚｡⋆(＾▽＾)" },
+              { label: "Behind you", text: "Still December 31 here, but Happy New Year in advance! Can't wait to call you 🥂(◕‿◕)" },
+              { label: "Video call", text: "Video call at your midnight? I'll stay up to count down with you (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧" },
+            ],
+          },
+          {
+            type: "p",
+            text: "For excited countdown faces, see [excited kaomoji](/excited-kaomoji/). Dancing faces for party photos are on [dance kaomoji](/dance-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "nye-symbols",
+        heading: "Fireworks, toast, and sparkle symbols",
+        blocks: [
+          {
+            type: "p",
+            text: "New Year messages often mix emoji with kaomoji. These are the most common symbols and how they read:",
+          },
+          {
+            type: "list",
+            items: [
+              "🎆 is fireworks, the classic midnight symbol.",
+              "🎇 is a sparkler, softer and good for quiet wishes.",
+              "🥂 shows clinking glasses, perfect for a toast.",
+              "🎍 is kadomatsu, a Japanese New Year pine decoration.",
+              "✨ adds sparkle around a face without changing its mood.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Emoji look different on iPhone and Android, but the meaning stays clear. If you want a text-only sparkle, use ✧ or ⋆ from [sparkle kaomoji](/sparkle-kaomoji/). Keep the whole message short enough to read on a lock screen, since many people see midnight texts as notifications first.",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -1783,7 +2204,7 @@ export const posts: BlogPost[] = [
     face: "❄(˘︶˘)☕",
     event: "Winter · Dec – Mar",
     published: "2026-10-21",
-    updated: "2026-10-21",
+    updated: "2026-12-23",
     related: ["/winter-kaomoji", "/sleepy-kaomoji", "/sick-kaomoji", "/hug-kaomoji"],
     sections: [
       {
@@ -1866,6 +2287,96 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "winter-plans",
+        heading: "Winter plans with friends and family",
+        blocks: [
+          {
+            type: "p",
+            text: "Cold months bring plans that only make sense in winter: sledding hills, holiday markets, and long drives to see family. Put the day and time in the first line. Add the kaomoji at the end so the details stay easy to find.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Sledding", text: "Fresh snow on the big hill! Sledding at 2, warm drinks after ⛄ヽ(・∀・)ﾉ" },
+              { label: "Holiday market", text: "The winter market opens Friday. Hot cider and handmade gifts? ❄(◕‿◕)❄" },
+              { label: "Family visit", text: "Driving up to see you this weekend. Sending warm hugs ahead of us (っ´▽`)っ🧣" },
+              { label: "Snow photo reply", text: "Your backyard looks like a postcard! Save me some snow ❆(*˘︶˘*)" },
+              { label: "Rain check", text: "Roads look bad tonight, can we move our dinner to Sunday? (｡•́︿•̀｡)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "winter-mornings",
+        heading: "Cold mornings and winter blues",
+        blocks: [
+          {
+            type: "p",
+            text: "Short winter days can make people tired and quiet. A small good-morning text helps more than a long one. Keep the tone gentle, and offer company instead of advice.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Dark morning", text: "Good morning! It's still dark outside, so here's some sunshine from me ☀(＾▽＾)" },
+              { label: "Monday slump", text: "January Mondays are rough. Coffee's on me this week ☕(っ˘ڡ˘ς)" },
+              { label: "Missing summer", text: "I miss the sun. Counting down to spring with you (｡•́︿•̀｡)❄" },
+              { label: "Checking in", text: "Haven't heard from you in a bit. How are you holding up this winter? 🧣(◕ᴗ◕)" },
+            ],
+          },
+          {
+            type: "p",
+            text: "If a friend sounds low, skip the jokes about hibernating. A warm [hug kaomoji](/hug-kaomoji/) and a simple question feel kinder.",
+          },
+        ],
+      },
+      {
+        id: "winter-symbols",
+        heading: "Which winter symbols to use, and where they fail",
+        blocks: [
+          {
+            type: "p",
+            text: "Winter messages lean on a handful of symbols. Each one has a slightly different feel:",
+          },
+          {
+            type: "list",
+            items: [
+              "❄ (U+2744) is the classic snowflake. It is widely supported and works in almost every app.",
+              "❅ and ❆ are tighter and outlined snowflakes. They look neat in pairs around a face.",
+              "☃ is the snowman text symbol, while ☃️ is the emoji version. The text one follows your font color.",
+              "☕ is a hot drink, good for cocoa and coffee check-ins.",
+              "((( ))) brackets around a face show shivering, like (((;ꏿ_ꏿ;))).",
+            ],
+          },
+          {
+            type: "p",
+            text: "Most phones draw these without trouble. Problems show up in older apps or custom game fonts, where a missing symbol turns into an empty box. If that happens, swap to ❄ or drop the symbol and keep the face. The guide on [kaomoji fonts and display](/guides/kaomoji-font-and-display/) explains why boxes appear.",
+          },
+        ],
+      },
+      {
+        id: "winter-tone",
+        heading: "Matching the tone to the person",
+        blocks: [
+          {
+            type: "p",
+            text: "The same snow day feels different to a kid, a parent, and a coworker. Adjust the words and the face:",
+          },
+          {
+            type: "list",
+            items: [
+              "Kids and close friends: big excitement works. Try (ﾉ◕ヮ◕)ﾉ or ☃️(＾▽＾)☃️.",
+              "Parents and grandparents: warm and practical is better. Add a check on heating, food, or travel.",
+              "Coworkers: keep it short. A small (•‿•) or ☕ is enough for a weather delay note.",
+              "Someone who is sick: caring beats funny. See [sick kaomoji](/sick-kaomoji/) for gentle get-well faces.",
+            ],
+          },
+          {
+            type: "p",
+            text: "One face per message is plenty. Two or three winter symbols around it add mood, but a long row of snowflakes makes the text harder to read on a phone.",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -1895,7 +2406,7 @@ export const posts: BlogPost[] = [
     face: "🧧(◕ᴗ◕✿)🏮",
     event: "Lunar New Year · Feb 6",
     published: "2026-11-04",
-    updated: "2026-11-04",
+    updated: "2026-12-23",
     related: ["/sparkle-kaomoji", "/happy-kaomoji", "/thank-you-kaomoji", "/bowing-kaomoji"],
     sections: [
       {
@@ -2034,6 +2545,70 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "korean-seollal",
+        heading: "Korean Seollal greetings",
+        blocks: [
+          {
+            type: "p",
+            text: "In Korea, Lunar New Year is called Seollal. Families bow to elders in a deep bow called sebae, and younger relatives often receive money afterward. A polite greeting fits this custom well.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Seollal", text: "Saehae bok mani badeuseyo! Happy Seollal to you and your family m(_ _)m🧧" },
+              { label: "To elders", text: "Wishing you health and happiness in the new year. Thank you for your care m(_ _)m" },
+              { label: "Friends", text: "Happy Seollal! Let's share tteokguk and catch up soon (◕‿◕✿)" },
+            ],
+          },
+          {
+            type: "p",
+            text: "For more polite bowing faces, see [bowing kaomoji](/bowing-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "symbols",
+        heading: "Red envelopes, lanterns, and lucky symbols",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "🧧 is the red envelope, often used for luck and money gifts.",
+              "🏮 is a red lantern, common in decorations and greetings.",
+              "🎆 suits fireworks on New Year's Eve and the first day.",
+              "🌸 fits Vietnamese Tet, when peach and apricot blossoms are popular.",
+              "🐐 marks the Year of the Goat in 2027.",
+            ],
+          },
+          {
+            type: "p",
+            text: "These are emoji, so their style changes by platform. Keep the kaomoji simple so the greeting reads clearly even if an emoji looks different. For grateful notes after gifts, browse [thank you kaomoji](/thank-you-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "replies",
+        heading: "Replying to Lunar New Year wishes",
+        blocks: [
+          {
+            type: "p",
+            text: "A reply should return the good wishes. Use the same language as the sender if you can, and keep the tone warm.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Warm reply", text: "Happy Lunar New Year to you too! Wishing you health and good luck all year (◕ᴗ◕✿)🧧" },
+              { label: "To elders", text: "Thank you for your wishes. Wishing you good health in the new year m(_ _)m" },
+              { label: "Playful reply", text: "Happy New Year! May your dumplings always be perfectly folded (っ˘ڡ˘ς)🥟" },
+            ],
+          },
+          {
+            type: "p",
+            text: "If a relative sent a long blessing, reply with a full sentence rather than a single emoji. It shows you read it. Cheerful reply faces are on [happy kaomoji](/happy-kaomoji/).",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -2067,7 +2642,7 @@ export const posts: BlogPost[] = [
     face: "(◍•ᴗ•◍)💘",
     event: "Valentine's Day · Feb 14",
     published: "2026-10-21",
-    updated: "2026-10-21",
+    updated: "2026-12-23",
     related: ["/valentine-kaomoji", "/love-kaomoji", "/heart-kaomoji", "/kiss-kaomoji"],
     sections: [
       {
@@ -2158,6 +2733,94 @@ export const posts: BlogPost[] = [
           },
         ],
       },
+      {
+        id: "valentine-cards",
+        heading: "Short lines for cards and gifts",
+        blocks: [
+          {
+            type: "p",
+            text: "A card or gift tag has less room than a text. Use one short line and one small face. Handwritten cards can include a simple kaomoji too, as long as you copy each character carefully.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Card line", text: "Every day with you feels like a gift (◍•ᴗ•◍)❤" },
+              { label: "Gift tag", text: "For my favorite person, with love ♡(^‿^♡)" },
+              { label: "Chocolate note", text: "Sweet treats for my sweet person 🍫(˘︶˘).｡*♡" },
+              { label: "Flower note", text: "These flowers reminded me of you 🌹(｡♥‿♥｡)" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "valentine-replies",
+        heading: "Replying to a Valentine's message",
+        blocks: [
+          {
+            type: "p",
+            text: "Getting a sweet message deserves a reply that matches it. If you feel the same, say so clearly. If you are unsure, a kind and friendly reply keeps things comfortable.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Partner reply", text: "You made my whole day! I love you too (っ˘з(˘⌣˘ )❤" },
+              { label: "Crush reply, yes", text: "That made me smile so much. Coffee sounds great (*ﾉωﾉ)" },
+              { label: "Crush reply, friendly", text: "Happy Valentine's Day! Thanks for the sweet message (◕‿◕)" },
+              { label: "Friend reply", text: "Aww, love you too! Best Galentine ever 🎀(≧▽≦)♡" },
+            ],
+          },
+          {
+            type: "p",
+            text: "A blush face keeps a reply warm without adding pressure. See [shy kaomoji](/shy-kaomoji/) for more bashful options.",
+          },
+        ],
+      },
+      {
+        id: "valentine-symbols",
+        heading: "Hearts, kisses, and Cupid symbols",
+        blocks: [
+          {
+            type: "p",
+            text: "Valentine's faces use a few symbols again and again. Knowing what each one adds helps you pick the right tone:",
+          },
+          {
+            type: "list",
+            items: [
+              "♡ is an outline heart. It feels light and friendly.",
+              "❤ and 💕 are emoji hearts. They look colorful and more romantic.",
+              "з is often used as a puckered kissing mouth, as in (˘з˘).",
+              "💌 is a love letter, good for long-distance notes.",
+              "💘 is a heart with an arrow, a playful Cupid touch.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Text hearts like ♡ stay the same on every device. Emoji hearts change style between iPhone and Android, but they are easy to recognize. For more heart faces, browse [heart kaomoji](/heart-kaomoji/) and [kiss kaomoji](/kiss-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "valentine-after",
+        heading: "After Valentine's Day and other love notes",
+        blocks: [
+          {
+            type: "p",
+            text: "Love notes do not have to stop on February 14. A small message the next day, or on a random Tuesday, can mean even more because nobody expects it.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Day after", text: "Still smiling about yesterday. Thank you for making it special ( ˘͈ ᵕ ˘͈♡)" },
+              { label: "Thank you", text: "The chocolates were lovely, but seeing you was the best part 🍫(◍•ᴗ•◍)" },
+              { label: "Just because", text: "No reason, just wanted to say I adore you (｡♥‿♥｡)" },
+            ],
+          },
+          {
+            type: "p",
+            text: "For romantic faces beyond Valentine's Day, visit [love kaomoji](/love-kaomoji/). If you want to check how a face might be read, the [guide to reading kaomoji](/guides/how-to-read-kaomoji/) explains eyes, mouths, and blush marks.",
+          },
+        ],
+      },
     ],
     faqs: [
       {
@@ -2179,7 +2842,7 @@ export const posts: BlogPost[] = [
   {
     slug: "roblox-bio-kaomoji-ideas",
     title: "Roblox Bio Ideas with Kaomoji: About Me Templates, Trading Statuses & Chat Lines",
-    titleSegment: "Roblox Bio Ideas: About Me Templates with Kaomoji",
+    titleSegment: "Roblox Bio Ideas & Templates with Kaomoji",
     description:
       "25+ Roblox bio templates and chat lines with filter-safe kaomoji: About section intros, trading statuses, obby reactions, AFK messages, and co-op openers.",
     intro:
@@ -2187,7 +2850,7 @@ export const posts: BlogPost[] = [
     face: "(^_^)v",
     event: "Gaming · Roblox",
     published: "2026-10-24",
-    updated: "2026-10-24",
+    updated: "2026-12-23",
     related: ["/roblox-kaomoji", "/happy-kaomoji", "/uwu-kaomoji", "/cool-kaomoji", "/kaomoji-app"],
     sections: [
       {
@@ -2285,11 +2948,100 @@ export const posts: BlogPost[] = [
           {
             type: "list",
             items: [
-              "Swap to pure keyboard punctuation from the [Roblox kaomoji](/roblox-kaomoji/) page — faces built from ( ), ^, _, and T rarely get hashed.",
+              "Swap to pure keyboard punctuation from the [Roblox kaomoji](/roblox-kaomoji/) page. Faces built from ( ), ^, _, and T rarely get hashed.",
               "Remember that @usernames and Display Names will not accept kaomoji symbols; save your faces for your About bio and in-game chat.",
               "Skip multiline drawings on Roblox and save [kaomoji art](/art-kaomoji/) for your Discord server.",
               "Playing on PC? Keep the [kaomoji app](/kaomoji-app/) open in a pinned browser tab so you can copy faces between rounds in one click.",
             ],
+          },
+        ],
+      },
+      {
+        id: "bio-by-game",
+        heading: "Bio ideas by favorite game type",
+        blocks: [
+          {
+            type: "p",
+            text: "Players often check a profile before accepting a friend request or a trade. A bio that names your favorite type of game helps them know what to expect. Keep each line short, and use one keyboard face.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Obby fan", text: "(^_^)v obby player | always down for a race to the finish" },
+              { label: "Roleplay", text: "roleplay fan (>w<) | friendly, no drama please" },
+              { label: "Tycoon", text: "(-_-)b tycoon grinder | building my empire one day at a time" },
+              { label: "Horror games", text: "(o_o) horror maps | I scream every time" },
+              { label: "Simulator", text: "UwU simulator lover | collecting pets and snacks" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "bio-friends",
+        heading: "Friend, group, and commission lines",
+        blocks: [
+          {
+            type: "p",
+            text: "Your About box can answer common questions before people ask. Say whether friend requests are open, which group you belong to, or if you take build requests.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Friends open", text: "(^o^)/ friend requests open | say hi!" },
+              { label: "Group member", text: "(^_^) member of a building group | check my creations" },
+              { label: "Commissions open", text: "Studio builds open (⌐■_■) | message me in game" },
+              { label: "Looking for team", text: "looking for a team for weekend events \\(^o^)/" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Do not put outside contact details in your bio. Roblox filters many of them, and sharing them can put younger players at risk.",
+          },
+        ],
+      },
+      {
+        id: "filter-safe",
+        heading: "Choosing filter-safe faces",
+        blocks: [
+          {
+            type: "p",
+            text: "Not every kaomoji survives Roblox. Simple faces made from keyboard characters are the safest choice. Here is a quick comparison:",
+          },
+          {
+            type: "list",
+            items: [
+              "Usually safe: (^_^), (-_-), (T_T), (>_<), UwU, o7, \\(^o^)/.",
+              "Sometimes filtered: faces with many rare symbols, long lines of decoration, or unusual scripts.",
+              "Often turned into boxes: characters from scripts that game fonts skip, such as some Thai or Kannada letters.",
+              "Not allowed in names: most symbols, so keep faces out of your username and Display Name.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a face turns into ###, replace it with a shorter one and save again. Test the bio on mobile too, because the About box wraps differently on small screens. For more safe options, see [happy kaomoji](/happy-kaomoji/) and [cool kaomoji](/cool-kaomoji/).",
+          },
+        ],
+      },
+      {
+        id: "chat-etiquette",
+        heading: "Chat lines for trading and teamwork",
+        blocks: [
+          {
+            type: "p",
+            text: "In trading servers and team games, clear messages matter more than decoration. Say what you offer or need, then add a small face to sound friendly.",
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Trade offer", text: "trading my spare pet for a rare one, fair offers only (^_^)b" },
+              { label: "Decline politely", text: "thanks for the offer, but I'll pass this time (-_-)" },
+              { label: "Team plan", text: "I'll guard the base, you go for the flag! (^_^)v" },
+              { label: "Good game", text: "good game everyone, that was close! \\(^o^)/" },
+            ],
+          },
+          {
+            type: "p",
+            text: "Short faces keep chat readable during fast rounds. If you play with friends on Discord after the game, [uwu kaomoji](/uwu-kaomoji/) has softer faces for relaxed chats.",
           },
         ],
       },
@@ -2324,11 +3076,11 @@ export const posts: BlogPost[] = [
     description:
       "25+ aesthetic Instagram and TikTok bio dividers with kaomoji: coquette ribbons ୨୧, sparkle lines ✧, soft pastel stacks, and one-line captions ready to copy.",
     intro:
-      "A good bio divider gives your profile breathing room — separating your name from your links or framing a single mood face so your bio looks intentional instead of crowded. Every template below pairs lines from our [kaomoji borders and dividers](/border-kaomoji/) collection with soft faces you can copy in one tap.",
+      "A good bio divider gives your profile breathing room, separating your name from your links or framing a single mood face so your bio looks intentional instead of crowded. Every template below pairs lines from our [kaomoji borders and dividers](/border-kaomoji/) collection with soft faces you can copy in one tap.",
     face: "─── ⋆⋅☆⋅⋆ ───",
     event: "Social · Bios",
     published: "2026-10-24",
-    updated: "2026-10-24",
+    updated: "2026-12-23",
     related: ["/border-kaomoji", "/cute-kaomoji", "/sparkle-kaomoji", "/shy-kaomoji", "/cute-symbols"],
     sections: [
       {
@@ -2437,8 +3189,105 @@ export const posts: BlogPost[] = [
               "Keep horizontal lines under 16–18 characters wide so they stay on a single row on smaller iPhones.",
               "If a divider wraps after you save, edit the bio and delete two ─ dashes from both the left and right ends.",
               "Want to mix individual hearts, bows, and brackets yourself? Grab pieces from [cute symbols](/cute-symbols/) or read our [soft kaomoji copy guide](/guides/kaomoji-soft-copy/).",
-              "Check how your bio looks in both light mode and dark mode — Unicode text dividers automatically switch color with the user's theme.",
+              "Check how your bio looks in both light mode and dark mode. Unicode text dividers automatically switch color with the user's theme.",
             ],
+          },
+        ],
+      },
+      {
+        id: "bio-layout",
+        heading: "Planning a bio layout with dividers",
+        blocks: [
+          {
+            type: "p",
+            text: "A bio usually has three jobs: say who you are, show what you post, and point to a link. Dividers help readers see those parts at a glance. Give each part its own line, and use one divider style across the whole bio.",
+          },
+          {
+            type: "list",
+            items: [
+              "Line 1: a short divider or a face that sets the mood.",
+              "Line 2: who you are or what you make, in a few words.",
+              "Line 3: interests separated by a small mark like · or ⋆.",
+              "Optional last line: a matching divider to close the bio.",
+            ],
+          },
+          {
+            type: "messages",
+            items: [
+              { label: "Creator bio", text: "─── ⋆⋅☆⋅⋆ ───\nphoto + film notes\n⋆ new post every friday ⋆\n─── ⋆⋅☆⋅⋆ ───" },
+              { label: "Student bio", text: "୨୧ ────── ୨୧\nstudy • sketch • sleep\n(˶ᵔ ᵕ ᵔ˶)\n୨୧ ────── ୨୧" },
+            ],
+          },
+        ],
+      },
+      {
+        id: "divider-characters",
+        heading: "Divider characters and how they differ",
+        blocks: [
+          {
+            type: "p",
+            text: "Most divider lines use one of a few line characters. They look similar, but their length and weight change how the bio feels:",
+          },
+          {
+            type: "list",
+            items: [
+              "─ (U+2500) is a thin box-drawing line. It joins neatly into long, clean rules.",
+              "━ (U+2501) is the heavy version. It looks bolder and suits darker, minimal bios.",
+              "⋆ (U+22C6) is a small star operator. It works as a soft dot between words.",
+              "⋅ (U+22C5) is a centered dot, lighter than a normal bullet.",
+              "୨୧ is a pair of shapes often used as a ribbon or bow.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Mixing thin and heavy lines in one bio can look uneven. Pick one line weight, then add stars or ribbons as accents. For single hearts, bows, and brackets to build your own line, use [cute symbols](/cute-symbols/).",
+          },
+        ],
+      },
+      {
+        id: "divider-problems",
+        heading: "Fixing common divider problems",
+        blocks: [
+          {
+            type: "p",
+            text: "Dividers break in a few predictable ways. Here is how to spot and fix each one:",
+          },
+          {
+            type: "list",
+            items: [
+              "Gaps between dashes: some fonts draw ─ slightly shorter than the character width. Switch to ━ or use fewer, longer pieces.",
+              "A box instead of a symbol: the font lacks that character. Replace rare marks with ⋆, ✧, or ♡.",
+              "Line breaks lost: some apps collapse blank lines. Put a visible divider on its own line instead of an empty one.",
+              "Bio cut off: Instagram bios allow 150 characters. Count symbols too, because each one uses part of the limit.",
+              "Changed after saving: paste the bio into a note first, then copy it into the app in one go.",
+            ],
+          },
+          {
+            type: "p",
+            text: "If a face in the middle of a divider looks broken, test a simpler one. The [aesthetic kaomoji](/aesthetic-kaomoji/) page has soft faces that pair well with thin lines.",
+          },
+        ],
+      },
+      {
+        id: "divider-platforms",
+        heading: "Using the same divider on other profiles",
+        blocks: [
+          {
+            type: "p",
+            text: "A divider that fits Instagram may not fit everywhere. Each profile has its own width and rules:",
+          },
+          {
+            type: "list",
+            items: [
+              "TikTok: 80 characters total, so use one short line.",
+              "Discord About Me: wider on desktop, so longer lines and small stacks work well.",
+              "X bio: one compact line keeps the profile tidy.",
+              "YouTube channel description: only the first lines show before More, so put the divider near the top.",
+            ],
+          },
+          {
+            type: "p",
+            text: "Before you settle on a style, check the profile on a phone and a computer. The guide to [kaomoji for bios and usernames](/guides/kaomoji-for-bios-and-usernames/) covers character limits and symbols that some platforms reject. For sparkle-heavy looks, browse [sparkle kaomoji](/sparkle-kaomoji/).",
           },
         ],
       },

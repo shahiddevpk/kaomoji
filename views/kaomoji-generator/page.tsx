@@ -4,7 +4,7 @@ import { LearnSection } from "@/components/kaomoji/learn-section";
 import { KaomojiGenerator } from "@/components/kaomoji/kaomoji-generator";
 import { LazyRecentlyCopied } from "@/components/kaomoji/lazy-client";
 import { JsonLd } from "@/components/layout/json-ld";
-import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, generatorAppJsonLd, pageMetadata } from "@/lib/seo";
 import { getPage, relatedPages } from "@/lib/site";
 import Link from "@/components/link";
 import { ProseLinks } from "@/components/kaomoji/prose-links";
@@ -20,6 +20,7 @@ export default function KaomojiGeneratorPage() {
   return (
     <article className="mx-auto w-full max-w-6xl px-4 py-8">
       <JsonLd data={breadcrumbJsonLd(page)} />
+      <JsonLd data={generatorAppJsonLd(page)} />
       {faqSchema ? <JsonLd data={faqSchema} /> : null}
       <Breadcrumbs page={page} />
       <h1 className="mt-4 type-h1 tracking-tight">{page.heading}</h1>

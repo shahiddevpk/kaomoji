@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { BLOG_INDEX, postPath, type BlogPost } from "@/lib/blog";
 import { metadataFor, OG_IMAGE } from "@/lib/guide-seo";
-import { siteConfig } from "@/lib/site";
+import { authorRef, publisherRef } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/utils";
 
 export function blogIndexMetadata(): Metadata {
@@ -33,7 +33,6 @@ export function blogBreadcrumbJsonLd(post?: BlogPost) {
 }
 
 export function postJsonLd(post: BlogPost) {
-  const org = { "@type": "Organization", name: siteConfig.siteName, url: absoluteUrl("/") };
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -42,8 +41,8 @@ export function postJsonLd(post: BlogPost) {
     image: OG_IMAGE.url,
     datePublished: post.published,
     dateModified: post.updated,
-    author: org,
-    publisher: { ...org, logo: { "@type": "ImageObject", url: absoluteUrl("/apple-touch-icon.png") } },
+    author: authorRef(),
+    publisher: publisherRef(),
     mainEntityOfPage: absoluteUrl(postPath(post)),
   };
 }

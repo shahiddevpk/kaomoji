@@ -1,6 +1,7 @@
 import Link from "@/components/link";
 import { TrustView } from "@/components/layout/trust-view";
-import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/layout/json-ld";
+import { authorPersonJsonLd, pageMetadata } from "@/lib/seo";
 import { getPage } from "@/lib/site";
 import { isAdSenseEnabled } from "@/lib/ads";
 
@@ -10,6 +11,8 @@ export const metadata = pageMetadata(page);
 
 export default function AboutPage() {
   return (
+    <>
+    <JsonLd data={authorPersonJsonLd()} />
     <TrustView page={page}>
       <p>
         Faces are sorted by how they feel: core moods (cute, happy, cat, sad, crying,
@@ -114,5 +117,6 @@ export default function AboutPage() {
         .
       </p>
     </TrustView>
+    </>
   );
 }

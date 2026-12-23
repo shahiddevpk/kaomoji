@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site";
 export const rootMetadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Kaomoji Library — Browse by Mood | Paste Kaomoji",
+    default: "Kaomoji Library: Browse by Mood | Paste Kaomoji",
     template: `%s | ${siteConfig.siteName}`,
   },
   description: siteConfig.description,
@@ -17,20 +17,20 @@ export const rootMetadata: Metadata = {
     locale: "en_US",
     url: siteConfig.url,
     siteName: siteConfig.siteName,
-    title: "Kaomoji Library — Browse by Mood | Paste Kaomoji",
+    title: "Kaomoji Library: Browse by Mood | Paste Kaomoji",
     description: siteConfig.description,
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Paste Kaomoji — kaomoji library by mood",
+        alt: "Paste Kaomoji: kaomoji library by mood",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kaomoji Library — Browse by Mood | Paste Kaomoji",
+    title: "Kaomoji Library: Browse by Mood | Paste Kaomoji",
     description: siteConfig.description,
     images: ["/og.png"],
   },

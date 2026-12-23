@@ -14,11 +14,18 @@ export function KaomojiGridCore({
   items,
   empty = "No faces for this page yet.",
   compact = false,
+  idPrefix,
 }: {
   items: Array<GridItem>;
   empty?: string;
   /** Denser grid for single symbols. */
   compact?: boolean;
+  /**
+   * Optional scope for pages that render more than one grid, so the same face
+   * shown in two grids gets two different DOM ids ("<idPrefix>-face-<id>").
+   * copy-provider reads the face id from the part after "face-".
+   */
+  idPrefix?: string;
 }) {
   if (items.length === 0) {
     return (
@@ -32,7 +39,9 @@ export function KaomojiGridCore({
     <ul className={compact ? "kaomoji-grid kaomoji-grid--compact" : "kaomoji-grid"}>
       {items.map((item) => {
         const tall = isTall(item);
-        const faceId = `face-${item.id}`;
+        const faceId = idPrefix
+          ? `${idPrefix}-face-${item.id}`
+          : `face-${item.id}`;
         return (
           <li key={item.id} className={item.wide ? "kaomoji-cell--wide" : undefined}>
             <article

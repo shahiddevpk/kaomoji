@@ -29,6 +29,7 @@ import { postsForPage } from "@/lib/blog";
 import { guidesForPage } from "@/lib/guides";
 import { relatedPages, subcategoryNavItems, type SitePage } from "@/lib/site";
 import { breadcrumbJsonLd, faqJsonLd, howToJsonLd, itemListJsonLd } from "@/lib/seo";
+import { monthYearLabel, pageLastModified } from "@/lib/content-dates";
 import { ProseLinks } from "@/components/kaomoji/prose-links";
 import { HubExtras } from "@/components/kaomoji/hub-extras";
 
@@ -347,7 +348,12 @@ export function CategoryView({
       </h1>
       {safePage === 1 && total > 0 ? (
         <p className="mt-2 type-meta text-muted">
-          {total.toLocaleString("en-US")} faces in this collection - Updated November 2026
+          {total.toLocaleString("en-US")} faces in this collection - Updated{
+            " "
+          }
+          <time dateTime={pageLastModified(page)}>
+            {monthYearLabel(pageLastModified(page))}
+          </time>
         </p>
       ) : null}
       <p className="mt-3 max-w-2xl whitespace-pre-line type-body text-muted lcp-hero">{page.intro}</p>
@@ -464,7 +470,7 @@ export function CategoryView({
             A few faces from nearby categories.
           </p>
           <div className="mt-4">
-            <KaomojiGrid items={relatedFaces} />
+            <KaomojiGrid items={relatedFaces} idPrefix="related" />
           </div>
         </section>
       ) : null}
